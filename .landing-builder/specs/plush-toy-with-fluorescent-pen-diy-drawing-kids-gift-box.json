@@ -1,0 +1,273 @@
+{
+  "handle": "plush-toy-with-fluorescent-pen-diy-drawing-kids-gift-box",
+  "suffix": "lp-plush-toy-with-fluorescent-pen-diy-drawing-kids-gift-box",
+  "badge": "Glow-in-the-dark plush · fluorescent pen included",
+  "benefits": [
+    [
+      "moon",
+      "Glow-in-the-dark plush fabric"
+    ],
+    [
+      "brush",
+      "Fluorescent pen included for drawing"
+    ],
+    [
+      "paw",
+      "4 animals: penguin, bear, fox, rabbit"
+    ],
+    [
+      "gift",
+      "Comes in a ready-to-give box"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-2",
+        "eyebrow": "Glow plush gift box",
+        "heading": "Draw on a plush toy and watch it glow",
+        "text": "The special fabric absorbs light and glows in the dark. A fluorescent pen lets you draw patterns on the plush surface, then you can put the lights out and see them shine.",
+        "cta_label": "Choose your animal",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 1,
+        "image_alt": "Five plush animals glowing green and purple in the dark with hand-drawn heart and swirl patterns"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4",
+            "label": "animals"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Day and night",
+        "heading": "The same plush, in the light and in the dark",
+        "text": "The product photo shows the penguin half in daylight and half in the dark, with green glowing swirls and a purple fluorescent pen beside it.",
+        "cta_label": "Choose your animal",
+        "product_image_index": 4,
+        "image_alt": "Mint green penguin plush split between a light side and a dark side, with glowing green swirls and a purple pen"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Penguin, bear, fox and rabbit styles"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Short plush polyester with PP cotton filling"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Gift box with fluorescent pen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "2",
+        "color_scheme": "accent-2",
+        "eyebrow": "More than a plush",
+        "heading": "Soft to hug, fun to customize"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "moon",
+            "title": "Glows in the dark",
+            "text": "A special light-absorbing fabric gives each plush a night-time glow."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "brush",
+            "title": "Draw your own design",
+            "text": "The fluorescent pen lets you add your own patterns to the plush."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Soft and durable",
+            "text": "Short polyester plush filled with PP cotton is soft to hug and play with."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "gift",
+            "title": "Gift-ready box",
+            "text": "Comes in a box set, so it needs no extra wrapping."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Plush details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Plush toy / stuffed animal"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Outer fabric",
+            "value": "Polyester fiber, short plush"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Filling",
+            "value": "PP cotton"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Styles",
+            "value": "Glowing penguin, bear, fox, rabbit"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Accessory",
+            "value": "Fluorescent pen"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Box set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14 years and up"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 plush toy, 1 fluorescent pen, 1 gift box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose your animal in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The plush glows after it absorbs light."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Plush questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Pick a glowing friend",
+        "cta_text": "Choose an animal and add the gift box to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your animal"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is included?",
+            "answer": "<p>One plush toy, one fluorescent pen and a gift box.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What makes it glow?",
+            "answer": "<p>The plush is made from a special fabric that absorbs light and glows in the dark.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which animals are there?",
+            "answer": "<p>Penguin, bear, fox and rabbit.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer recommends 14 years and up.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

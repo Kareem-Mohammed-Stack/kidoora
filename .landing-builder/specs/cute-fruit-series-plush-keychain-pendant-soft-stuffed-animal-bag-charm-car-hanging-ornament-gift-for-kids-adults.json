@@ -1,0 +1,343 @@
+{
+  "handle": "cute-fruit-series-plush-keychain-pendant-soft-stuffed-animal-bag-charm-car-hanging-ornament-gift-for-kids-adults",
+  "suffix": "lp-cute-fruit-series-plush-keychain-pendant-soft-stuffed-ani",
+  "badge": "16 fruit and veggie characters · about 15 cm",
+  "benefits": [
+    [
+      "heart",
+      "16 smiling fruit and veggie styles"
+    ],
+    [
+      "pin",
+      "Keychain, bag charm or car ornament"
+    ],
+    [
+      "feather",
+      "Short plush with soft filling"
+    ],
+    [
+      "ruler",
+      "About 15 cm including the strap"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "eyebrow": "Plush charm",
+        "heading": "A smiling fruit that hangs on your bag, keys or mirror",
+        "text": "Each charm is a soft plush fruit or vegetable on a bracelet-style strap with aromatherapy particles. Choose from watermelon, apple, avocado, carrot, durian, sunflower and more.",
+        "cta_label": "Choose your character",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Purple mangosteen plush charm with a smiling face and a lilac strap, held in front of a white background"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "16",
+            "label": "characters"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "~15 cm",
+            "label": "with strap"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "3",
+        "color_scheme": "accent-2",
+        "eyebrow": "Carry it, hang it, give it",
+        "heading": "More than a keychain"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "pin",
+            "title": "Four ways to use it",
+            "text": "Use it as a keychain, bag charm, car hanging ornament or desktop decoration."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Soft to hold",
+            "text": "Short plush polyester fiber with soft cotton filling feels comfortable and huggable."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "gift",
+            "title": "A small gift",
+            "text": "Suited to birthdays, holidays and thank-you gifts for friends, family or colleagues."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "In the hand",
+        "heading": "Small enough to hold, sized for a bag strap",
+        "text": "The listing gives the height as about 15 cm including the strap. Product photos label some styles at other heights, from 11 cm for the peach and orange up to 15 cm for the apple, so check the photo of the character you pick.",
+        "cta_label": "Choose your character",
+        "product_image_index": 0,
+        "image_alt": "Hand holding a red apple plush charm with a smiling face and a red strap in front of a laptop"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Polyester short plush, soft cotton filling"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Aromatherapy particle bracelet strap"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Unisex design for ages 14 and above"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Plush details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Characters"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Plush toy / keychain ornament"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Polyester fiber (short plush)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Filling",
+            "value": "Soft plush cotton"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Size",
+            "value": "Approx. 15 cm including strap"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14 years and above"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 plush toy"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Watermelon"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Peach"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Orange"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pumpkin"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Apple"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Eggplant"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Mangosteen"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Carrot"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Kiwi fruit"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Star fruit"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Avocado"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pineapple"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Blueberry"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Persimmon"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Sunflower"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Durian"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Charm questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Pick a fruit friend",
+        "cta_text": "Choose your character and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your character"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How big is it?",
+            "answer": "<p>About 15 cm including the strap, according to the listing. Some product photos label individual styles slightly differently.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Short plush polyester fiber with soft cotton filling.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Where can I attach it?",
+            "answer": "<p>It works as a keychain, bag charm, car hanging ornament or desktop decoration.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists ages 14 and above.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

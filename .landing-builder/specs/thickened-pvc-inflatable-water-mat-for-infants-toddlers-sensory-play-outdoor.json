@@ -1,0 +1,252 @@
+{
+  "handle": "thickened-pvc-inflatable-water-mat-for-infants-toddlers-sensory-play-outdoor",
+  "suffix": "lp-thickened-pvc-inflatable-water-mat-for-infants-toddlers-s",
+  "badge": "60 cm and 100 cm · water or air",
+  "benefits": [
+    [
+      "droplet",
+      "Fill with water or air"
+    ],
+    [
+      "sun",
+      "Cool surface for summer play"
+    ],
+    [
+      "move",
+      "60 cm and 100 cm sizes"
+    ],
+    [
+      "shield",
+      "Thickened, non-toxic PVC"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "100 cm round mat",
+        "heading": "An underwater scene to pat, kick and crawl across",
+        "text": "The mat shows sharks, dolphins, octopuses and other sea creatures through a clear water layer. Fill it with water or air and let little hands and feet make the creatures move.",
+        "cta_label": "Choose your mat",
+        "product_image_index": 8,
+        "image_alt": "Round blue inflatable water mat with a shark, dolphin, crab and octopus design"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Round and square shapes"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Sharks, dolphins, octopuses and tropical fish"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Optional pump set"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Sensory play",
+        "heading": "Designed for floor time and garden days"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Bright underwater themes",
+            "text": "Vibrant sea-life prints are described as supporting visual perception and color recognition."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Pat, kick and crawl",
+            "text": "Encourages crawling, kicking and patting to build gross motor skills."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sun",
+            "title": "Cooling summer fun",
+            "text": "Filled with water or air, it offers a cool surface for outdoor summer play."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "scheme-64a2b88c-c634-4339-8359-e0e748086a7e",
+        "eyebrow": "Sizes and styles",
+        "heading": "Choose a 60 cm or 100 cm mat in your favorite sea theme",
+        "text": "Small mats are about 60 x 60 cm and larger mats are about 100 cm across or square. Select a shark, dolphin, octopus, tropical fish or underwater world design.",
+        "cta_label": "Choose your mat",
+        "note": "Specifications are provided by the manufacturer. Please supervise babies during water play.",
+        "product_image_index": 0,
+        "image_alt": "Round inflatable water mat printed with a colorful underwater reef scene and fish"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "60 cm",
+            "label": "small mat"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "100 cm",
+            "label": "large mat"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Mat details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Inflatable water / pat mat"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "PVC, thickened"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Small mats",
+            "value": "About 60 x 60 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Medium and large mats",
+            "value": "About 100 cm diameter or side length"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Options",
+            "value": "Pat pad, or pat pad with pump"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 inflatable water mat"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The smooth PVC surface wipes clean after use."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Use indoors or outdoors, and always supervise babies during water play."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Water mat questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Make floor time a little more fun",
+        "cta_text": "Choose a size and theme, then add the water mat to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your mat"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What do I fill it with?",
+            "answer": "<p>Water or air.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I clean it?",
+            "answer": "<p>Wipe the smooth PVC surface after use.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What sizes are there?",
+            "answer": "<p>About 60 cm and about 100 cm, in round and square styles.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is a pump included?",
+            "answer": "<p>Only in the option labeled with a pump.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

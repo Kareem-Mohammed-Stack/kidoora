@@ -1,0 +1,233 @@
+{
+  "handle": "inflatable-pool-toy-set-with-basketball-hoop-ring-toss-and-cactus-water-games",
+  "suffix": "lp-inflatable-pool-toy-set-with-basketball-hoop-ring-toss-an",
+  "badge": "Cross or cactus · 4 rings included",
+  "benefits": [
+    [
+      "umbrella",
+      "Ring toss for pool and backyard"
+    ],
+    [
+      "move",
+      "Inflates and deflates for easy storage"
+    ],
+    [
+      "sun",
+      "Bright cross or cactus shape"
+    ],
+    [
+      "shield",
+      "PVC with a repair patch included"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "Cross ring toss",
+        "heading": "Toss four rings onto a floating blue cross",
+        "text": "The cross style comes with four rings to throw at its colorful posts. It floats on the water, packs down flat and is made for pool days and backyard parties.",
+        "cta_label": "Choose your style",
+        "product_image_index": 2,
+        "image_alt": "Blue inflatable cross with orange, red, yellow and blue posts and four colored rings on a white cloth"
+      }
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Made for water play",
+        "heading": "Light, bright and easy to pack away"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Inflatable and portable",
+            "text": "Lightweight PVC is easy to inflate and deflate for storage and travel."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sun",
+            "title": "Vivid look",
+            "text": "Bright colors and fun shapes, a cross or a cactus, add visual appeal."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Durable PVC",
+            "text": "Made from PVC that resists wear and tear."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "home",
+            "title": "Pool or backyard",
+            "text": "Suitable for both pool and backyard play at parties and family activities."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "accent-2",
+        "eyebrow": "Cactus ring toss",
+        "heading": "Or choose a 63 cm cactus with a 30 cm base",
+        "text": "The cactus option stands about 63 cm tall on a round base about 30 cm across, with four rings to toss over its arms. Both styles come with a repair patch.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Green inflatable cactus with pink flowers on a round base, with three colored rings hanging on its arms"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "63 cm",
+            "label": "cactus height"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4",
+            "label": "rings included"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Set details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "PVC"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Styles",
+            "value": "A cross + four circles, or a cactus + four circles"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Cactus size",
+            "value": "About 63 cm tall, 30 cm base diameter (product photo)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "OPP bag"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 inflatable cross or cactus, 4 inflatable rings, 1 repair patch"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The product photos also show other inflatables in a pool scene. The packing list covers the cross or cactus, four rings and a repair patch."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose cross or cactus in the Style option."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Pool toy questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Make a splash",
+        "cta_text": "Pick the cross or the cactus and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your style"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is included?",
+            "answer": "<p>One inflatable cross or cactus, four inflatable rings and a repair patch.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does the set include the basketball hoop shown in some photos?",
+            "answer": "<p>The packing list does not mention a hoop, so please rely on the packing list above.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>PVC.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Where can I use it?",
+            "answer": "<p>In a pool or in the backyard.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

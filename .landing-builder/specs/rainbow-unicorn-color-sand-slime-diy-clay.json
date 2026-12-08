@@ -1,0 +1,259 @@
+{
+  "handle": "rainbow-unicorn-color-sand-slime-diy-clay",
+  "suffix": "lp-rainbow-unicorn-color-sand-slime-diy-clay",
+  "badge": "5 color blends · 165 g bottle",
+  "benefits": [
+    [
+      "sparkles",
+      "5 color blends to choose from"
+    ],
+    [
+      "hand",
+      "Clay-based sensory slime"
+    ],
+    [
+      "shield",
+      "Low-boron formula for kids"
+    ],
+    [
+      "box",
+      "11 x 8 cm bottle, 165 g"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-1",
+        "eyebrow": "Color sand slime",
+        "heading": "A rainbow of clay slime in a unicorn bottle",
+        "text": "The slime is clay-based and blends several colors, like pink, purple and blue, in one bottle. The product photos show it stretching and flowing from a unicorn-labeled jar.",
+        "cta_label": "Choose your colors",
+        "product_image_index": 0,
+        "image_alt": "Purple and blue slime stretching out of a clear unicorn-labeled slime bottle"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Made of clay"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Low-boron formula"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "White box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "inverse",
+        "eyebrow": "Five blends",
+        "heading": "Pick pink-purple-blue, yellow-purple-blue or even coffee",
+        "text": "The selector lists five color blends: pink purple blue, yellow purple blue, pink yellow green, pink white purple and coffee. Each bottle is about 11 x 8 cm and weighs 165 g.",
+        "cta_label": "Choose your colors",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Three slime bottles with purple caps and unicorn labels in blue and pink swirled slime"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "5",
+            "label": "color blends"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "165 g",
+            "label": "per bottle"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Playtime",
+        "heading": "Creative, sensory and sociable"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Vibrant colors",
+            "text": "Unicorn-inspired color options for creative play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Sensory stimulation",
+            "text": "Enhances tactile and visual stimulation while kids stretch and squish."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Low boron",
+            "text": "A low-boron formula described as safer for kids play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Play together",
+            "text": "Great for parent-child bonding and group activities."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "specs_heading": "Slime details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Clay"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Size",
+            "value": "11 x 8 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "165 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Pink purple blue, yellow purple blue, pink yellow green, pink white purple, coffee"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "White box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 rainbow unicorn color sand slime"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose your blend in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Product photos also show display boxes of several bottles. This listing is for one bottle."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Slime questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Choose a blend to play with",
+        "cta_text": "Pick a color blend and add the slime to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your colors"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How big is the bottle?",
+            "answer": "<p>About 11 x 8 cm, weighing 165 g.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Clay.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is the low-boron formula?",
+            "answer": "<p>The manufacturer lists a low-boron formula that it describes as safer for kids play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many bottles do I get?",
+            "answer": "<p>One. The photos that show display boxes are for reference only.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

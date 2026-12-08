@@ -1,0 +1,289 @@
+{
+  "handle": "electric-suspension-football-goal-net-shooting-game-with-lights-music-indoor-sports-toy-for-kids",
+  "suffix": "lp-electric-suspension-football-goal-net-shooting-game-with",
+  "badge": "Suspended football · lights and music on select models",
+  "benefits": [
+    [
+      "ball",
+      "Suspended football with LED lights"
+    ],
+    [
+      "volume",
+      "Light and music on select models"
+    ],
+    [
+      "smile",
+      "Single-player or two-player battle"
+    ],
+    [
+      "battery",
+      "Needs 3 AA batteries (not included)"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-2",
+        "eyebrow": "Indoor football toy",
+        "heading": "Kick a floating football around the living room",
+        "text": "This suspended football glides over the floor with glowing LED lights, so children can practice shots indoors without a big outdoor space. Choose a light-only or a light-and-music model.",
+        "cta_label": "Choose your model",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Boy kicking a glowing foam-edged football while two more light-up footballs sit on the floor"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3 AA",
+            "label": "batteries, not included"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Play with others",
+        "heading": "Practice alone or battle a friend",
+        "text": "The game supports single-player practice and two-player battle modes, which makes it easy to share with family or friends. Product photos show children playing with several lit footballs at once.",
+        "cta_label": "Choose your model",
+        "product_image_index": 2,
+        "image_alt": "Children kicking glowing light-up footballs on a grass lawn"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Single-player practice"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Two-player battle mode"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Easy assembly for quick setup and storage"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "4",
+        "color_scheme": "background-1",
+        "eyebrow": "Details",
+        "heading": "Built for lots of kicks"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "light",
+            "title": "LED lights",
+            "text": "Integrated LEDs add excitement to the game."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "volume",
+            "title": "Music effects",
+            "text": "Selected models add music to the lights."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Sturdy plastic",
+            "text": "Made from plastic described as strong enough for frequent kicking."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "home",
+            "title": "Indoor fun",
+            "text": "A football activity that does not need a large outdoor space."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Football details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Models"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power",
+            "value": "3 x AA batteries (not included)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box or bag, depending on model"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4 years and above"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 football toy, 1 instruction manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "809-2A: box, blue and white"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "809A: bag, blue and white"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "809-2: box, black and white"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "809: bag, black and white"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "5720: box, light and music"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "5720A: box, light only"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "5678: bag, light and music"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Bag, light only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Football questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Start a game indoors",
+        "cta_text": "Choose a model and add it to your cart. Batteries are not included.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your model"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Are batteries included?",
+            "answer": "<p>No. It needs 3 AA batteries, which are not included.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does every model play music?",
+            "answer": "<p>No. Some models have lights and music, and others have lights only. Check the model name in the selector.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many players?",
+            "answer": "<p>It supports single-player practice and two-player battle modes.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists children aged 4 and above.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

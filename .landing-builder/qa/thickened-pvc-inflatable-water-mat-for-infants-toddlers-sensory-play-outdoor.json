@@ -1,0 +1,96 @@
+{
+  "handle": "thickened-pvc-inflatable-water-mat-for-infants-toddlers-sensory-play-outdoor",
+  "suffix": "lp-thickened-pvc-inflatable-water-mat-for-infants-toddlers-s",
+  "url": "http://127.0.0.1:9292/products/thickened-pvc-inflatable-water-mat-for-infants-toddlers-sensory-play-outdoor?view=lp-thickened-pvc-inflatable-water-mat-for-infants-toddlers-s",
+  "at": "2026-11-30T13:13:10.426Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Thickened PVC Inflatable Water Mat for Infants Toddlers Sensory Play Outdoor",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          22,
+          28,
+          22,
+          24
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 25,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Thickened PVC Inflatable Water Mat for Infants Toddlers Sensory Play Outdoor",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          22,
+          28,
+          22,
+          24
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 25,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010803335361",
+    "after": "51010803368129",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010803368129",
+    "submitted": "51010803368129",
+    "requests": 1
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "handle": "silicone-pet-licking-mat-with-suction-cups-slow-feeder-puzzle-bowl-dog-cat-water-drink-station",
+  "suffix": "lp-silicone-pet-licking-mat-with-suction-cups-slow-feeder-pu",
+  "badge": "3 mat styles · 6 colors · dogs and cats",
+  "benefits": [
+    [
+      "bowl",
+      "Slow-feeder, hidden-food, lick styles"
+    ],
+    [
+      "shield",
+      "Food-grade, dishwasher-safe silicone"
+    ],
+    [
+      "pin",
+      "Suction cups grip floors and tiles"
+    ],
+    [
+      "paw",
+      "For dogs and cats"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "inverse",
+        "eyebrow": "Pet licking mat",
+        "heading": "Make mealtime a puzzle for your dog or cat",
+        "text": "This silicone mat has a textured surface that encourages natural licking. Choose a slow-feeder pattern, a hidden-food mat or an all-in-one water and lick pad, in six colors.",
+        "cta_label": "Choose your mat",
+        "note": "Specifications are provided by the manufacturer. Check with your vet if you have questions about your pet's feeding.",
+        "product_image_index": 1,
+        "image_alt": "Three interlocking silicone puzzle-piece mats in blue, orange and pink on a marble surface"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3",
+            "label": "mat styles"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "6",
+            "label": "colors"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "-40 to 250 C",
+            "label": "listed temperature range"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Three ways to serve",
+        "heading": "Pick the pattern that suits your pet"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "bowl",
+            "title": "Slow feeder puzzle mat",
+            "text": "A textured puzzle pattern turns food into something to work at."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Hidden food mat",
+            "text": "Hide treats or food in the surface to keep your pet busy."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "All-in-one lick pad",
+            "text": "A water and licking station in a single pad."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "In the home",
+        "heading": "Easy to clean and easy to keep in place",
+        "text": "Suction cups on the bottom grip floors and tiles so the mat stays put while your pet eats or licks. The silicone is food grade, odorless and described as dust-resistant and easy to wash by hand or in the dishwasher.",
+        "cta_label": "Choose your mat",
+        "product_image_index": 2,
+        "image_alt": "Corgi standing beside green interlocking silicone feeding mats on a wood floor"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Suction cups on the underside"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Dishwasher and hand-wash friendly"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Microwave, oven and freezer safe according to the listing"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Mat details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Food-grade silicone"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Green, macaron blue, macaron pink, pomegranate red, Klein blue, lemon yellow"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Hidden food mat",
+            "value": "27 x 21 x 5 cm, 540 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Slow feeder mat",
+            "value": "27 x 21 x 2.9 cm, 393 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "All-in-one water / lick pad",
+            "value": "27 x 21 x 3.7 cm, 340 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Temperature range",
+            "value": "-40 to 250 C"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 pet licking mat"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick your style and color in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Check with your vet if you have questions about your pet's diet or feeding routine."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Pet mat questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Add a licking mat to your pet routine",
+        "cta_text": "Choose a style and color, then add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your mat"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Food-grade silicone.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Will it slide around?",
+            "answer": "<p>Suction cups on the bottom hold it to floors and tiles.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I clean it?",
+            "answer": "<p>By hand or in the dishwasher.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it for dogs or cats?",
+            "answer": "<p>Both. It is described for dogs and cats.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

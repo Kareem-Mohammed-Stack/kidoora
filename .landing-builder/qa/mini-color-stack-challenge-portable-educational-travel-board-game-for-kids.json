@@ -1,0 +1,91 @@
+{
+  "handle": "mini-color-stack-challenge-portable-educational-travel-board-game-for-kids",
+  "suffix": "lp-mini-color-stack-challenge-portable-educational-travel-bo",
+  "url": "http://127.0.0.1:9292/products/mini-color-stack-challenge-portable-educational-travel-board-game-for-kids?view=lp-mini-color-stack-challenge-portable-educational-travel-bo",
+  "at": "2026-11-30T13:02:07.233Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Mini Color Stack Challenge Portable Educational Travel Board Game for Kids",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          35,
+          36,
+          38,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 1,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 1,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Mini Color Stack Challenge Portable Educational Travel Board Game for Kids",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          35,
+          36,
+          38,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 1,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 1,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010835218625",
+    "submitted": "51010835218625",
+    "requests": 1
+  }
+}

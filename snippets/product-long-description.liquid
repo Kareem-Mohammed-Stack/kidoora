@@ -1,0 +1,57 @@
+{%- comment -%}
+  Renders a multi-line text value (e.g. product.metafields.custom.long_description)
+  as formatted HTML:
+    - Blank lines separate blocks.
+    - Lines starting with "- ", "* " or "• " become <ul><li> items.
+    - Lines ending with ":" (short, not a bullet) become bold sub-headings.
+    - All other lines become <p> paragraphs.
+  Text is HTML-escaped. Outputs nothing when text is blank.
+
+  @param {string} text - Plain multi-line text
+{%- endcomment -%}
+{%- liquid
+  assign pld_lines = text | strip | newline_to_br | split: '<br />'
+  if text == blank
+    assign pld_lines = '' | split: ','
+  endif
+  assign pld_in_list = false
+
+  for pld_raw in pld_lines
+    assign pld_line = pld_raw | strip
+
+    if pld_line == blank
+      if pld_in_list
+        echo '</ul>'
+        assign pld_in_list = false
+      endif
+      continue
+    endif
+
+    assign pld_marker = pld_line | slice: 0, 2
+    if pld_marker == '- ' or pld_marker == '* ' or pld_marker == '• '
+      unless pld_in_list
+        echo '<ul>'
+        assign pld_in_list = true
+      endunless
+      assign pld_item = pld_line | slice: 2, pld_line.size | strip | escape
+      echo '<li>' | append: pld_item | append: '</li>'
+    else
+      if pld_in_list
+        echo '</ul>'
+        assign pld_in_list = false
+      endif
+      assign pld_text = pld_line | escape
+      assign pld_last = pld_line | slice: -1
+      if pld_last == ':' and pld_line.size < 80
+        echo '<p class="product-long-description__heading"><strong>' | append: pld_text | append: '</strong></p>'
+      else
+        echo '<p>' | append: pld_text | append: '</p>'
+      endif
+    endif
+  endfor
+
+  if pld_in_list
+    echo '</ul>'
+  endif
+-%}
+

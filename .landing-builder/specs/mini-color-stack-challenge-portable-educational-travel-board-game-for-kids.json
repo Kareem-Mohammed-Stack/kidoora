@@ -1,0 +1,215 @@
+{
+  "handle": "mini-color-stack-challenge-portable-educational-travel-board-game-for-kids",
+  "suffix": "lp-mini-color-stack-challenge-portable-educational-travel-bo",
+  "badge": "Pocket-size stacking game",
+  "benefits": [
+    [
+      "move",
+      "Travel-size case for on-the-go play"
+    ],
+    [
+      "eye",
+      "Color recognition and logic practice"
+    ],
+    [
+      "puzzle",
+      "Stacking challenge for kids and adults"
+    ],
+    [
+      "box",
+      "Storage box and manual included"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "Mini color stack",
+        "heading": "A stacking challenge that fits in a pocket",
+        "text": "Colorful rods slide into a compact blue case that doubles as storage. It is made for car rides, camping and waiting rooms, and for friendly competition between kids and adults.",
+        "cta_label": "Get the game",
+        "product_image_index": 2,
+        "image_alt": "Open aqua game case with a row of pink, yellow, green and blue stacking rods standing up"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact travel case"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Colorful stacking rods"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Instruction manual included"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Play anywhere",
+        "heading": "Small game, plenty to think about"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Compact and portable",
+            "text": "Ideal for travel, camping and on-the-go play without taking much space."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "eye",
+            "title": "Color recognition",
+            "text": "Matching colors helps children practice recognition and logical thinking."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Hand-eye coordination",
+            "text": "The stacking mechanism asks for careful, steady hands."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Sturdy build",
+            "text": "Made from sturdy artificial materials for frequent handling."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "specs_heading": "Game details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Stacking challenge game"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Artificial material (plastic / composite)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Color theme",
+            "value": "Multi-color"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Set",
+            "value": "1 set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Game pieces, 1 instruction manual, 1 storage box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "It plays well for both kids and adults."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Use the instruction manual for the rules."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Game questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Take the challenge along",
+        "cta_text": "Add the mini color stack to your cart.",
+        "show_price": true,
+        "cta_label": "Get the game"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the box?",
+            "answer": "<p>Game pieces, an instruction manual and a storage box.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it portable?",
+            "answer": "<p>Yes. The compact size is made for travel and camping.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Who can play?",
+            "answer": "<p>Kids and adults. The listing describes it as competitive fun for both.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

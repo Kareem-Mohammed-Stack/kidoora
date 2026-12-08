@@ -1,0 +1,238 @@
+{
+  "handle": "foaming-slime-glue-sensory-toy",
+  "suffix": "lp-foaming-slime-glue-sensory-toy",
+  "badge": "38 themed options · 110 ml per box",
+  "benefits": [
+    [
+      "sparkles",
+      "38 themed options to choose from"
+    ],
+    [
+      "droplet",
+      "Soft foaming slime texture"
+    ],
+    [
+      "box",
+      "110 ml per container"
+    ],
+    [
+      "heart",
+      "Fun for parent-child play"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "tall",
+        "color_scheme": "accent-2",
+        "eyebrow": "Strawberry cream",
+        "heading": "Foamy slime that holds its swirls and dimples",
+        "text": "This clay-based slime has a unique foaming texture, so it piles up into soft peaks and sinks into smooth dimples when you press it. Each container holds 110 ml.",
+        "cta_label": "Choose your slime",
+        "product_image_index": 3,
+        "image_alt": "Pink and white swirled foaming slime with a small strawberry decoration and a finger-sized dimple"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Clay-based slime"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "110 ml per container"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Containers measure 7 cm by 4 cm"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-1",
+        "eyebrow": "Sensory slime",
+        "heading": "Pick a flavor and a mood: peach honey, sea of stars, unicorn and more",
+        "text": "The selector lists 38 options, with themes from strawberries and peaches to avocado, winter ice and unicorn blends. Each one is a small container of foaming slime for sensory play.",
+        "cta_label": "Choose your slime",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "Round slime containers with white and colored lids arranged in a loose group on a white background"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "38",
+            "label": "selector options"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "110 ml",
+            "label": "per container"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Hands-on play",
+        "heading": "Soft, squishy and made to share"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Sensory play",
+            "text": "Foaming texture supports hand-eye coordination and sensory development."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Parent-child bonding",
+            "text": "Described as ideal for playing together and for stress-relief activities."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Cognitive skills",
+            "text": "Shaping and pressing the foam builds cognitive skills as well as dexterity."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Slime details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Clay-based slime"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Volume",
+            "value": "110 ml per container"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Container size",
+            "value": "7 x 4 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 foaming glue slime"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose your theme in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Product photos show example textures and colors for each theme."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Slime questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Find your foaming slime",
+        "cta_text": "Choose a theme and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your slime"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How much slime is in each container?",
+            "answer": "<p>110 ml.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>A clay-based slime.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many themes are there?",
+            "answer": "<p>The selector shows 38 options.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What does it feel like?",
+            "answer": "<p>A soft, foamy texture for pressing, stretching and shaping.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "handle": "cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll-with-movable-tail-for-kids-girls-boys",
+  "suffix": "lp-cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll",
+  "badge": "12 styles · about 18 cm",
+  "benefits": [
+    [
+      "heart",
+      "12 styles: capybara, husky, panda"
+    ],
+    [
+      "hand",
+      "Wraps around your wrist"
+    ],
+    [
+      "feather",
+      "Polyester plush with PP cotton filling"
+    ],
+    [
+      "ruler",
+      "About 18 cm tall"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-1",
+        "eyebrow": "Plush wrist companion",
+        "heading": "A soft capybara that goes wherever your wrist goes",
+        "text": "This plush doubles as a bracelet: wrap it around your wrist or sit it on your desk. Pick a capybara in brown, pink or beige, or choose a husky or panda, with or without a turtle shell.",
+        "cta_label": "Choose your plush",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Collage of capybara, pink and beige plush bracelets wrapped around a wrist, with a green turtle shell on some"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "12",
+            "label": "styles"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "~18 cm",
+            "label": "height"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Plush details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Outer fabric",
+            "value": "Polyester fiber"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Filling",
+            "value": "PP cotton"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Height",
+            "value": "Approximately 18 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Designs",
+            "value": "Capybara (basic, turtle style, bare, pink and beige variants), husky, bear, panda, rotating tail version"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 plush toy bracelet"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick your style in the Color option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Accessories such as the turtle shell and baseball vary by style."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "tall",
+        "color_scheme": "inverse",
+        "eyebrow": "Black and white",
+        "heading": "The panda that hugs your wrist",
+        "text": "The product photos show each plush curled around a wrist. There are capybara versions with a turtle shell, a baseball accessory or no accessory, as well as husky, bear and panda designs.",
+        "cta_label": "Choose your plush",
+        "product_image_index": 7,
+        "image_alt": "Panda plush bracelet wrapped around a wrist in a warm room"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Capybara, husky, bear and panda designs"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Optional turtle shell and baseball accessories"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Versions with a movable tail"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "accent-2",
+        "eyebrow": "Why it is easy to like",
+        "heading": "Soft, portable and a little bit playful"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Soft to the touch",
+            "text": "High-quality polyester fiber with PP cotton filling for a soft feel."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Movable tail",
+            "text": "Some versions have a tail that shakes or rotates for extra fun."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Easy to carry",
+            "text": "About 18 cm tall, so it fits in a bag or pocket as well as on your wrist."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Plush questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Pick your plush pal",
+        "cta_text": "Choose a style and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your plush"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How tall is it?",
+            "answer": "<p>About 18 cm.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made from?",
+            "answer": "<p>Polyester fiber outer fabric with PP cotton filling.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I wear it?",
+            "answer": "<p>Yes. It is designed as both a plush toy and a wrist bracelet accessory.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does the tail move?",
+            "answer": "<p>Some versions have a movable tail that can shake or rotate.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

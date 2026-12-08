@@ -1,0 +1,13 @@
+{%- comment -%}
+  Store logo (general-store factory). Replaces the Kidoora master SVG wordmark.
+  Parameters kept for compatibility: width, class (color_text / color_accent are ignored).
+{%- endcomment -%}
+<img
+  src="{{ 'store-logo.png' | asset_url }}"
+  alt="{{ shop.name | escape }}"
+  class="{{ class | default: 'header__heading-logo motion-reduce' }}"
+  width="{{ width | default: settings.logo_width | default: 160 }}"
+  height="{{ width | default: settings.logo_width | default: 160 | divided_by: 1.2806 | round }}"
+  loading="lazy"
+  style="max-height: 48px; width: auto; height: auto; display: block; object-fit: contain;"
+>

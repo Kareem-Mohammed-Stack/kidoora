@@ -1,0 +1,96 @@
+{
+  "handle": "educational-magnetic-building-blocks-set-with-english-letters-and-numbers-for-kids-teens-stem-learning-toy",
+  "suffix": "lp-educational-magnetic-building-blocks-set-with-english-let",
+  "url": "http://127.0.0.1:9393/products/educational-magnetic-building-blocks-set-with-english-letters-and-numbers-for-kids-teens-stem-learning-toy?view=lp-educational-magnetic-building-blocks-set-with-english-let",
+  "at": "2026-11-30T14:02:51.066Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Educational Magnetic Building Blocks Set with English Letters and Numbers for Kids Teens STEM Learning Toy",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          38,
+          34,
+          34,
+          35
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Educational Magnetic Building Blocks Set with English Letters and Numbers for Kids Teens STEM Learning Toy",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          38,
+          34,
+          34,
+          35
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010824863937",
+    "after": "51010824995009",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010824995009",
+    "submitted": "51010824995009",
+    "requests": 1
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "handle": "cute-fruit-series-plush-keychain-pendant-soft-stuffed-animal-bag-charm-car-hanging-ornament-gift-for-kids-adults",
+  "suffix": "lp-cute-fruit-series-plush-keychain-pendant-soft-stuffed-ani",
+  "url": "http://127.0.0.1:9393/products/cute-fruit-series-plush-keychain-pendant-soft-stuffed-animal-bag-charm-car-hanging-ornament-gift-for-kids-adults?view=lp-cute-fruit-series-plush-keychain-pendant-soft-stuffed-ani",
+  "at": "2026-11-30T14:00:28.626Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cute Fruit Series Plush Keychain Pendant Soft Stuffed Animal Bag Charm Car Hanging Ornament Gift for Kids Adults",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          34,
+          35,
+          29,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 17,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cute Fruit Series Plush Keychain Pendant Soft Stuffed Animal Bag Charm Car Hanging Ornament Gift for Kids Adults",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          34,
+          35,
+          29,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 17,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010743271617",
+    "after": "51010743763137",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010743763137",
+    "submitted": "51010743763137",
+    "requests": 1
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "handle": "liquid-chalk-pen-set-dust-free-erasable-marker-for-blackboard-glass-acrylic-led-light-board-art-drawing-kids",
+  "suffix": "lp-liquid-chalk-pen-set-dust-free-erasable-marker-for-blackb",
+  "badge": "Single pens to 12-color sets",
+  "benefits": [
+    [
+      "brush",
+      "Dust-free water-based liquid chalk"
+    ],
+    [
+      "light",
+      "Bright colors on LED light boards"
+    ],
+    [
+      "refresh",
+      "Wipes off glass, acrylic and blackboards"
+    ],
+    [
+      "layers",
+      "Single pens to 12-color sets"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "scheme-black",
+        "eyebrow": "Liquid chalk pens",
+        "heading": "Glowing colors for LED boards, windows and chalkboards",
+        "text": "Water-based liquid chalk pens give bright, dust-free lines that wipe off smooth surfaces. Pick a single white pen, a brush pen, or a 6 to 12-color set.",
+        "cta_label": "Choose your set",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Row of liquid chalk pens in front of a lit LED writing board covered in colorful hand-lettered menu items"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "10.2 cm",
+            "label": "pen length"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4.5-5 g",
+            "label": "per pen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Clean lines",
+        "heading": "No dust, no ghost marks"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "brush",
+            "title": "Dust-free ink",
+            "text": "The liquid formula leaves no dust or residue on hands and surfaces."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Easy to erase",
+            "text": "Designed to wipe from blackboards, glass and acrylic without ghost marks."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "light",
+            "title": "LED-board brightness",
+            "text": "Vibrant colors stand out under LED light boards for creative displays."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Color sets",
+        "heading": "A set for every kind of lettering",
+        "text": "The 6-pack, 7-color, 8-pack and 12-color sets arrive in an OPP bag. The product photos show a pen cap and fine round tip in each color.",
+        "cta_label": "Choose your set",
+        "product_image_index": 11,
+        "image_alt": "Bag of liquid chalk pens in rainbow colors with a pink floral header card on a pink background"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Round-head tip"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Plastic pen body with water-based ink"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "OPP bag packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Pen details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Surfaces and sets"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Liquid chalk pen"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Body and ink",
+            "value": "Plastic body, water-based ink"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Length",
+            "value": "10.2 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 4.5 to 5 g per pen"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Tip",
+            "value": "Round head"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Features",
+            "value": "Erasable, dust-free, non-toxic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "OPP bag"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Works on chalkboards, glass, acrylic, windows, mirrors and plastic signs"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Sets: single pen, 6-pack, 7-color set, 8-pack, 12-color set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick the set in the Refill color option"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Pen questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Start lettering",
+        "cta_text": "Pick a pen set and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your set"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What surfaces can I write on?",
+            "answer": "<p>Chalkboards, glass, acrylic, windows, mirrors and plastic signs.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is the ink water-based?",
+            "answer": "<p>Yes. The ink is water-based.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How long is each pen?",
+            "answer": "<p>10.2 cm.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What sets are available?",
+            "answer": "<p>Single pens, a 6-pack, a 7-color set, an 8-pack and a 12-color set.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

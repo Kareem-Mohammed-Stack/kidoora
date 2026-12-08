@@ -1,0 +1,263 @@
+{
+  "handle": "magic-water-drawing-mat-for-kids-reusable-colorful-graffiti-floor-play-mat-with-pen-educational-toy",
+  "suffix": "lp-magic-water-drawing-mat-for-kids-reusable-colorful-graffi",
+  "badge": "Water-only drawing · reusable",
+  "benefits": [
+    [
+      "droplet",
+      "Draws with water only, no ink"
+    ],
+    [
+      "refresh",
+      "Drawings fade as they dry, reuse again"
+    ],
+    [
+      "ruler",
+      "Large 100 x 70 cm drawing area"
+    ],
+    [
+      "smile",
+      "Listed for ages 4 to 6"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "eyebrow": "Water drawing mat",
+        "heading": "Paint with water on a mat that clears itself",
+        "text": "Fill a water brush and draw on the polyester mat. Colors appear while it is wet and fade as it dries, so the same mat can be used again and again without paint or markers.",
+        "cta_label": "Get the mat",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Three children drawing on a large ocean-themed water drawing mat with shapes, stencils and water pens beside it"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "100 x 70 cm",
+            "label": "mat area"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4-6",
+            "label": "listed age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "layout": "columns",
+        "color_scheme": "background-1",
+        "eyebrow": "How to use the water brush",
+        "heading": "Fill, close and start painting"
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Loosen the cap",
+            "text": "Turn the cap toward ON to loosen it."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Fill with water",
+            "text": "Fill the brush with clean water."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Tighten the cap",
+            "text": "Turn the cap toward OFF to tighten it."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Start painting",
+            "text": "Draw on the mat and watch the colors appear."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Why parents like it",
+        "heading": "Mess-free and made to be reused"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "No paints or markers",
+            "text": "Only water is needed, which keeps clothes and floors clean."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Reusable polyester",
+            "text": "Drawings appear when wet and fade away when dry for endless reuse."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Skills while playing",
+            "text": "Supports fine motor skills, color recognition and creativity."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Mat details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Polyester"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Watercolor drawing board / floor mat"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Mat size",
+            "value": "100 x 70 cm (product photo)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Function",
+            "value": "Writing, painting, early education, color recognition"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4-6 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packing list",
+            "value": "1 water drawing mat"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Product photos show water pens, stencils and shapes next to the mat, while the packing list names the mat only. Please rely on the packing list."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Drawings clear as the water dries, which depends on temperature and air flow."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Drawing mat questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Let them paint with water",
+        "cta_text": "Add the drawing mat to your cart.",
+        "show_price": true,
+        "cta_label": "Get the mat"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Do I need paint?",
+            "answer": "<p>No. The mat uses water only.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Do the drawings disappear?",
+            "answer": "<p>Yes. They fade as the mat dries, so you can draw again.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Are pens included?",
+            "answer": "<p>The title mentions a pen and the photos show pens, but the packing list lists only the mat. Please check before buying if you need them.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The listing gives children aged 4 to 6.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

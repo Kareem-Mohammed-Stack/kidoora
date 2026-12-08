@@ -1,0 +1,96 @@
+{
+  "handle": "liquid-chalk-pen-set-dust-free-erasable-marker-for-blackboard-glass-acrylic-led-light-board-art-drawing-kids",
+  "suffix": "lp-liquid-chalk-pen-set-dust-free-erasable-marker-for-blackb",
+  "url": "http://127.0.0.1:9292/products/liquid-chalk-pen-set-dust-free-erasable-marker-for-blackboard-glass-acrylic-led-light-board-art-drawing-kids?view=lp-liquid-chalk-pen-set-dust-free-erasable-marker-for-blackb",
+  "at": "2026-11-30T13:00:47.979Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Liquid Chalk Pen Set Dust Free Erasable Marker for Blackboard Glass Acrylic LED Light Board Art Drawing Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          34,
+          33,
+          40,
+          28
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Liquid Chalk Pen Set Dust Free Erasable Marker for Blackboard Glass Acrylic LED Light Board Art Drawing Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          34,
+          33,
+          40,
+          28
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010631729345",
+    "after": "51010631958721",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010631958721",
+    "submitted": "51010631958721",
+    "requests": 1
+  }
+}

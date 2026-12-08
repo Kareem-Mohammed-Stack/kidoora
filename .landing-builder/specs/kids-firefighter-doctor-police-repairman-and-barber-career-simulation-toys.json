@@ -1,0 +1,280 @@
+{
+  "handle": "kids-firefighter-doctor-police-repairman-and-barber-career-simulation-toys",
+  "suffix": "lp-kids-firefighter-doctor-police-repairman-and-barber-caree",
+  "badge": "6 wooden role-play waist bags",
+  "benefits": [
+    [
+      "hand",
+      "Wooden tool set in a waist bag"
+    ],
+    [
+      "smile",
+      "6 careers to role-play"
+    ],
+    [
+      "move",
+      "Compact, 24 x 15 x 6 cm, 0.4 kg"
+    ],
+    [
+      "shield",
+      "Listed as meeting CPC and CE standards"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "accent-1",
+        "eyebrow": "Career role-play sets",
+        "heading": "Strap on the bag and start the shift",
+        "text": "Each wooden set packs the tools of a different job into a waist bag, so children can play doctor, police officer, hairdresser, repairman, firefighter or barber, indoors or out.",
+        "cta_label": "Choose a career",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Six waist bags in pink, blue, gray and black laid out with wooden doctor, police, barber, repair and firefighter toys"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "6",
+            "label": "careers"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4-6",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Firefighter",
+        "heading": "Axe, extinguisher and radio, ready for the call",
+        "text": "The firefighter bag holds wooden pretend tools. Product photos show a fire extinguisher, an axe, a radio and a compass beside the belt.",
+        "cta_label": "Choose a career",
+        "product_image_index": 7,
+        "image_alt": "Gray waist bag with wooden toy fire extinguisher, axe, radio and compass"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Wooden pretend tools"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Waist bag for carrying small parts"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Indoor or outdoor role-play"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "Barber and hairdresser",
+        "heading": "A salon in a bag: comb, scissors and hair dryer",
+        "text": "The barber bag (blue) and hairdresser bag (pink) hold wooden grooming props. The photo shows a comb, scissors, a clipper and a hair dryer around the bag.",
+        "cta_label": "Choose a career",
+        "product_image_index": 8,
+        "image_alt": "Blue waist bag with wooden toy combs, scissors, hair dryer and clipper laid out in front"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Barber waist bag in blue"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Hairdresser waist bag in pink"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Wood construction"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Set details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Careers and standards"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Dimensions",
+            "value": "24 x 15 x 6 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "0.4 kg"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Wood"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4-6 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 waist bag, 1 toy accessories set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Doctor"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Police officer"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Hairdresser (pink)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Repairman"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Firefighter"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Barber (blue)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The manufacturer lists the product as complying with CPC and CE standards."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Role-play questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Which job will they pick?",
+        "cta_text": "Choose a career set and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose a career"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which careers are available?",
+            "answer": "<p>Doctor, police officer, hairdresser, repairman, firefighter and barber.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Wood, with a waist bag for carrying the pieces.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists children aged 4 to 6.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How big is the set?",
+            "answer": "<p>24 x 15 x 6 cm and about 0.4 kg.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

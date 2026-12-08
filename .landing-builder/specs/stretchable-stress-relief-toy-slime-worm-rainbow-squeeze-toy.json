@@ -1,0 +1,252 @@
+{
+  "handle": "stretchable-stress-relief-toy-slime-worm-rainbow-squeeze-toy",
+  "suffix": "lp-stretchable-stress-relief-toy-slime-worm-rainbow-squeeze",
+  "badge": "Rainbow and two-tone · 14.5 to 18.5 cm",
+  "benefits": [
+    [
+      "sparkles",
+      "Rainbow and two-tone segmented bodies"
+    ],
+    [
+      "hand",
+      "Soft ABS you can bend and squeeze"
+    ],
+    [
+      "ruler",
+      "14.5 cm to 18.5 cm long"
+    ],
+    [
+      "smile",
+      "Caterpillar, slug, ant and more"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "eyebrow": "Fidget slug toy",
+        "heading": "A rainbow slug that bends, twists and squeezes",
+        "text": "Chunky rainbow segments let this squishy worm curl into a ring, stretch out straight or wiggle like a caterpillar. Pick your character and length from the selector.",
+        "cta_label": "Choose your worm",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Two rainbow segmented slug toys with big googly eyes, one orange-headed and one yellow-headed"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14.5-18.5 cm",
+            "label": "lengths"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "35-63 g",
+            "label": "weights"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "scheme-64a2b88c-c634-4339-8359-e0e748086a7e",
+        "eyebrow": "Bend it",
+        "heading": "Fold it into a ring, stretch it into a line",
+        "text": "The product photos show the slug rolled in a hand, bent into a rainbow circle and stretched flat. The movable segments make it a satisfying toy to fidget with.",
+        "cta_label": "Choose your worm",
+        "product_image_index": 7,
+        "image_alt": "Hand holding a rainbow segmented slug toy, shown curled into a ring, squeezed and stretched out"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Rainbow and two-tone color options"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Character options: caterpillar, slug, ant, snail"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Packaging: bare, OPP bag or color box"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "accent-2",
+        "eyebrow": "Why it fidgets well",
+        "heading": "Colorful, springy and easy to carry"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Tactile play",
+            "text": "Soft ABS material gives a satisfying feel when squeezed."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Bright colors",
+            "text": "Rainbow and two-tone designs are eye-catching."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "smile",
+            "title": "Stress-relief toy",
+            "text": "Designed as a stress relief toy for squeezing and playing."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Toy details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Options"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Lengths",
+            "value": "14.5 cm, 18 cm and 18.5 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "35 g (14.5 cm), 63 g (18.5 cm)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Characters",
+            "value": "Caterpillar, slug, ant, snail, sugar baby"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Bare, OPP bag or color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 toy"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose the character and size in the Color option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose the packaging in the Specifications option."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Fidget worm questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Pick a worm to wiggle",
+        "cta_text": "Choose your character and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your worm"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How long is it?",
+            "answer": "<p>14.5 cm, 18 cm or 18.5 cm, depending on the option.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>ABS.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How much does it weigh?",
+            "answer": "<p>35 g for the 14.5 cm size and 63 g for the 18.5 cm size.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What packaging can I choose?",
+            "answer": "<p>Bare, in an OPP bag, or in a color box.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

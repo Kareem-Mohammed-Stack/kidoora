@@ -1,0 +1,652 @@
+{
+  "products": {
+    "1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain-teaser-with-diverse-art-themes-including-anime-scenery-and-famous-paintings-for-stress-relief-and-home-decor": {
+      "id": "11173187223745",
+      "title": "1000 Piece Adult Jigsaw Puzzle Set - High Difficulty Brain Teaser with Diverse Art Themes Including Anime Scenery and Famous Paintings for Stress Relief and Home Decor",
+      "suffix": "lp-1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain",
+      "assignedSuffix": "lp-1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:31 desktop+mobile pass; ATC payload verified (storefront sold-out in preview)",
+        "2026-11-30T12:47 desktop+mobile QA pass",
+        "2026-11-30T13:09 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:09:53.763Z",
+      "publishedAt": "2026-11-30T13:16:50.190Z"
+    },
+    "500-in-1-classic-mini-handheld-game-console-retro-video-player-portable-entertainment-device-for-kids-and-adults": {
+      "id": "11173100748993",
+      "title": "500 in 1 Classic Mini Handheld Game Console Retro Video Player Portable Entertainment Device for Kids and Adults",
+      "suffix": "lp-500-in-1-classic-mini-handheld-game-console-retro-video-p",
+      "assignedSuffix": "lp-500-in-1-classic-mini-handheld-game-console-retro-video-p",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:33 FAIL 500-in-1-classic-mini-handheld-game-console-retro-video-player-portable-entertainment-device-for-kids-and-adults   - desktop: JS errors: Access to script at 'http://cdn.shopify.com/shopifycloud/s",
+        "2026-11-30T12:34 desktop+mobile QA pass",
+        "2026-11-30T12:37 desktop+mobile QA pass",
+        "2026-11-30T12:48 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:48:06.123Z",
+      "publishedAt": "2026-11-30T13:16:50.192Z"
+    },
+    "6-color-sensory-slime-toy-set-for-kids": {
+      "id": "11173205049537",
+      "title": "6-Color Sensory Slime Toy Set for Kids",
+      "suffix": "lp-6-color-sensory-slime-toy-set-for-kids",
+      "assignedSuffix": "lp-6-color-sensory-slime-toy-set-for-kids",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:34 desktop+mobile QA pass",
+        "2026-11-30T12:48 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:48:29.069Z",
+      "publishedAt": "2026-11-30T13:16:50.192Z"
+    },
+    "british-military-vehicle-building-blocks-set-cruiser-tank-bren-gun-carrier-wwii-miniature-assembly-toy-kit-for-kids": {
+      "id": "11173101764801",
+      "title": "British Military Vehicle Building Blocks Set Cruiser Tank Bren Gun Carrier WWII Miniature Assembly Toy Kit for Kids",
+      "suffix": "lp-british-military-vehicle-building-blocks-set-cruiser-tank",
+      "assignedSuffix": "lp-british-military-vehicle-building-blocks-set-cruiser-tank",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:37 desktop+mobile QA pass",
+        "2026-11-30T12:48 desktop+mobile QA pass",
+        "2026-11-30T13:10 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:10:22.810Z",
+      "publishedAt": "2026-11-30T13:16:50.193Z"
+    },
+    "card-machine-educational-toy-for-children": {
+      "id": "11173218451649",
+      "title": "Card machine educational toy for children",
+      "suffix": "lp-card-machine-educational-toy-for-children",
+      "assignedSuffix": "lp-card-machine-educational-toy-for-children",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:38 desktop+mobile QA pass",
+        "2026-11-30T12:49 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:49:18.967Z",
+      "publishedAt": "2026-11-30T13:16:50.193Z"
+    },
+    "children-baby-waterproof-shampoo-cap-adjustable-bath-hat-for-newborn-toddler-hair-washing": {
+      "id": "11173217173697",
+      "title": "Children Baby Waterproof Shampoo Cap Adjustable Bath Hat for Newborn Toddler Hair Washing",
+      "suffix": "lp-children-baby-waterproof-shampoo-cap-adjustable-bath-hat",
+      "assignedSuffix": "lp-children-baby-waterproof-shampoo-cap-adjustable-bath-hat",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:38 desktop+mobile QA pass",
+        "2026-11-30T12:49 desktop+mobile QA pass",
+        "2026-11-30T13:10 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:10:52.272Z",
+      "publishedAt": "2026-11-30T13:16:50.193Z"
+    },
+    "childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-and-construction-toys-indoor-sensory-activity-gift": {
+      "id": "11173210423489",
+      "title": "Children's Kinetic Sand Play Kit with Sandbox Tray Molds and Construction Toys Indoor Sensory Activity Gift",
+      "suffix": "lp-childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-a",
+      "assignedSuffix": "lp-childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-a",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:39 desktop+mobile QA pass",
+        "2026-11-30T12:50 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:50:06.957Z",
+      "publishedAt": "2026-11-30T13:16:50.194Z"
+    },
+    "childrens-puzzle-brain-logical-thinking-training-mini-magic-beads-table-games": {
+      "id": "11173179588801",
+      "title": "Children's puzzle brain logical thinking training Mini magic beads table games",
+      "suffix": "lp-childrens-puzzle-brain-logical-thinking-training-mini-mag",
+      "assignedSuffix": "lp-childrens-puzzle-brain-logical-thinking-training-mini-mag",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:41 desktop+mobile QA pass",
+        "2026-11-30T12:50 desktop+mobile QA pass",
+        "2026-11-30T13:11 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:11:18.715Z",
+      "publishedAt": "2026-11-30T13:16:50.195Z"
+    },
+    "childrens-sticky-ball-dart-target-game": {
+      "id": "11173242110145",
+      "title": "Childrens Sticky Ball Dart Target Game",
+      "suffix": "lp-childrens-sticky-ball-dart-target-game",
+      "assignedSuffix": "lp-childrens-sticky-ball-dart-target-game",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:42 desktop+mobile QA pass",
+        "2026-11-30T12:51 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:51:07.782Z",
+      "publishedAt": "2026-11-30T13:16:50.195Z"
+    },
+    "childrens-sticky-ball-throwing-target-game": {
+      "id": "11173243912385",
+      "title": "Childrens Sticky Ball Throwing Target Game",
+      "suffix": "lp-childrens-sticky-ball-throwing-target-game",
+      "assignedSuffix": "lp-childrens-sticky-ball-throwing-target-game",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:42 desktop+mobile QA pass",
+        "2026-11-30T12:51 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:51:35.188Z",
+      "publishedAt": "2026-11-30T13:16:50.196Z"
+    },
+    "christmas-countdown-calendar-puzzle-box": {
+      "id": "11173191549121",
+      "title": "Christmas Countdown Calendar Puzzle Box",
+      "suffix": "lp-christmas-countdown-calendar-puzzle-box",
+      "assignedSuffix": "lp-christmas-countdown-calendar-puzzle-box",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:42 FAIL christmas-countdown-calendar-puzzle-box   - desktop: H1 count 2   - mobile: H1 count 2 ",
+        "2026-11-30T12:43 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:43:49.485Z",
+      "publishedAt": "2026-11-30T13:16:50.196Z"
+    },
+    "christmas-themed-squishy-dumplings-fidget-toys-stress-relief-slow-rising-bun-squeeze-balls-for-adults-kids-holiday-gift": {
+      "id": "11173111300289",
+      "title": "Christmas Themed Squishy Dumplings Fidget Toys Stress Relief Slow Rising Bun Squeeze Balls for Adults Kids Holiday Gift",
+      "suffix": "lp-christmas-themed-squishy-dumplings-fidget-toys-stress-rel",
+      "assignedSuffix": "lp-christmas-themed-squishy-dumplings-fidget-toys-stress-rel",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:44 desktop+mobile QA pass",
+        "2026-11-30T13:11 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:11:45.353Z",
+      "publishedAt": "2026-11-30T13:16:50.196Z"
+    },
+    "color-changing-sensory-slime-toy": {
+      "id": "11173199184065",
+      "title": "Color Changing Sensory Slime Toy",
+      "suffix": "lp-color-changing-sensory-slime-toy",
+      "assignedSuffix": "lp-color-changing-sensory-slime-toy",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:45 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:45:04.749Z",
+      "publishedAt": "2026-11-30T13:16:50.197Z"
+    },
+    "colorful-pearl-crystal-mud-eggs-sensory-play-slime": {
+      "id": "11173207998657",
+      "title": "Colorful Pearl Crystal Mud Eggs Sensory Play Slime",
+      "suffix": "lp-colorful-pearl-crystal-mud-eggs-sensory-play-slime",
+      "assignedSuffix": "lp-colorful-pearl-crystal-mud-eggs-sensory-play-slime",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:45 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:45:27.732Z",
+      "publishedAt": "2026-11-30T13:16:50.197Z"
+    },
+    "cpcce-kidsrens-montessori-early-education-finger-arithmetic-games": {
+      "id": "11173182341313",
+      "title": "Cpcce Kidsren's Montessori Early Education Finger Arithmetic Games",
+      "suffix": "lp-cpcce-kidsrens-montessori-early-education-finger-arithmet",
+      "assignedSuffix": "lp-cpcce-kidsrens-montessori-early-education-finger-arithmet",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:45 desktop+mobile QA pass",
+        "2026-11-30T13:12 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:12:09.763Z",
+      "publishedAt": "2026-11-30T13:16:50.198Z"
+    },
+    "cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll-with-movable-tail-for-kids-girls-boys": {
+      "id": "11173219598529",
+      "title": "Cute Capybara Plush Toy Bracelet Soft Stuffed Animal Doll with Movable Tail for Kids Girls Boys",
+      "suffix": "lp-cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll",
+      "assignedSuffix": "lp-cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:46 desktop+mobile QA pass",
+        "2026-11-30T13:12 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:12:36.823Z",
+      "publishedAt": "2026-11-30T13:16:50.198Z"
+    },
+    "cute-cartoon-dinosaur-vinyl-night-light-soft-led-bedside-lamp-for-kids-bedroom-student-dormitory-decor": {
+      "id": "11173097734337",
+      "title": "Cute Cartoon Dinosaur Vinyl Night Light Soft LED Bedside Lamp for Kids Bedroom Student Dormitory Decor",
+      "suffix": "lp-cute-cartoon-dinosaur-vinyl-night-light-soft-led-bedside",
+      "assignedSuffix": "lp-cute-cartoon-dinosaur-vinyl-night-light-soft-led-bedside",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:46 desktop+mobile QA pass",
+        "2026-11-30T13:18 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:18:10.040Z",
+      "publishedAt": "2026-11-30T13:18:47.771Z"
+    },
+    "cute-fruit-series-plush-keychain-pendant-soft-stuffed-animal-bag-charm-car-hanging-ornament-gift-for-kids-adults": {
+      "id": "11173176049857",
+      "title": "Cute Fruit Series Plush Keychain Pendant Soft Stuffed Animal Bag Charm Car Hanging Ornament Gift for Kids Adults",
+      "suffix": "lp-cute-fruit-series-plush-keychain-pendant-soft-stuffed-ani",
+      "assignedSuffix": "lp-cute-fruit-series-plush-keychain-pendant-soft-stuffed-ani",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:44 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:44:41.519Z",
+      "publishedAt": "2026-11-30T13:16:50.200Z"
+    },
+    "diy-magic-wave-ball-kit-with-electric-inflator-educational-plastic-toy-for-kids-parent-child-interaction-game": {
+      "id": "11173102321857",
+      "title": "DIY Magic Wave Ball Kit with Electric Inflator Educational Plastic Toy for Kids Parent Child Interaction Game",
+      "suffix": "lp-diy-magic-wave-ball-kit-with-electric-inflator-educationa",
+      "assignedSuffix": "lp-diy-magic-wave-ball-kit-with-electric-inflator-educationa",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:47 FAIL diy-magic-wave-ball-kit-with-electric-inflator-educational-plastic-toy-for-kids-parent-child-interaction-game   - QA script error: Execution context was destroyed, most likely because of a naviga",
+        "2026-11-30T12:52 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:52:26.133Z",
+      "publishedAt": "2026-11-30T13:16:50.200Z"
+    },
+    "diy-modular-clay-flower-shaper-mold-maker-handmade-art-craft-tool-kit-for-kids-adults": {
+      "id": "11173222547649",
+      "title": "DIY Modular Clay Flower Shaper Mold Maker Handmade Art Craft Tool Kit for Kids Adults",
+      "suffix": "lp-diy-modular-clay-flower-shaper-mold-maker-handmade-art-cr",
+      "assignedSuffix": "lp-diy-modular-clay-flower-shaper-mold-maker-handmade-art-cr",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:52 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:52:55.569Z",
+      "publishedAt": "2026-11-30T13:16:50.201Z"
+    },
+    "diy-slow-rising-squishy-stress-ball-kit-tpe-sensory-fidget-toy-for-adults-kids": {
+      "id": "11173108515009",
+      "title": "DIY Slow Rising Squishy Stress Ball Kit TPE Sensory Fidget Toy for Adults Kids",
+      "suffix": "lp-diy-slow-rising-squishy-stress-ball-kit-tpe-sensory-fidge",
+      "assignedSuffix": "lp-diy-slow-rising-squishy-stress-ball-kit-tpe-sensory-fidge",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:53 desktop+mobile QA pass",
+        "2026-11-30T13:13 desktop+mobile QA pass",
+        "2026-11-30T13:18 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:18:32.008Z",
+      "publishedAt": "2026-11-30T13:18:47.774Z"
+    },
+    "dry-erase-math-flash-cards-for-kids-addition-subtraction-learning-games": {
+      "id": "11173183619265",
+      "title": "Dry-Erase Math Flash Cards for Kids Addition Subtraction Learning Games",
+      "suffix": "lp-dry-erase-math-flash-cards-for-kids-addition-subtraction",
+      "assignedSuffix": "lp-dry-erase-math-flash-cards-for-kids-addition-subtraction",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:53 FAIL dry-erase-math-flash-cards-for-kids-addition-subtraction-learning-games   - note: variant id unchanged after clicking options (may be same variant or unavailable combo)   - QA script error: Execu",
+        "2026-11-30T12:56 desktop+mobile QA pass (re-run after transient navigation error)",
+        "2026-11-30T13:08 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:08:21.871Z",
+      "publishedAt": "2026-11-30T13:16:50.201Z"
+    },
+    "duck-bubble-bath-water-turning-snow-slime-foaming-glue-stress-relief-sensory-toy-for-kids": {
+      "id": "11173196071105",
+      "title": "Duck Bubble Bath Water Turning Snow Slime Foaming Glue Stress Relief Sensory Toy for Kids",
+      "suffix": "lp-duck-bubble-bath-water-turning-snow-slime-foaming-glue-st",
+      "assignedSuffix": "lp-duck-bubble-bath-water-turning-snow-slime-foaming-glue-st",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:54 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:54:28.987Z",
+      "publishedAt": "2026-11-30T13:16:50.202Z"
+    },
+    "educational-magnetic-building-blocks-set-with-english-letters-and-numbers-for-kids-teens-stem-learning-toy": {
+      "id": "11173223628993",
+      "title": "Educational Magnetic Building Blocks Set with English Letters and Numbers for Kids Teens STEM Learning Toy",
+      "suffix": "lp-educational-magnetic-building-blocks-set-with-english-let",
+      "assignedSuffix": "lp-educational-magnetic-building-blocks-set-with-english-let",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:54 desktop+mobile QA pass",
+        "2026-11-30T13:13 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:13:35.488Z",
+      "publishedAt": "2026-11-30T13:16:50.202Z"
+    },
+    "electric-paper-airplane-diy-kit-with-4-channel-remote-control-stem-educational-toy-for-kids": {
+      "id": "11173101371585",
+      "title": "Electric Paper Airplane DIY Kit with 4 Channel Remote Control STEM Educational Toy for Kids",
+      "suffix": "lp-electric-paper-airplane-diy-kit-with-4-channel-remote-con",
+      "assignedSuffix": "lp-electric-paper-airplane-diy-kit-with-4-channel-remote-con",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:55 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:55:41.602Z",
+      "publishedAt": "2026-11-30T13:16:50.202Z"
+    },
+    "electric-suspension-football-goal-net-shooting-game-with-lights-music-indoor-sports-toy-for-kids": {
+      "id": "11173237096641",
+      "title": "Electric Suspension Football Goal Net Shooting Game with Lights Music Indoor Sports Toy for Kids",
+      "suffix": "lp-electric-suspension-football-goal-net-shooting-game-with",
+      "assignedSuffix": "lp-electric-suspension-football-goal-net-shooting-game-with",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:56 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:56:28.015Z",
+      "publishedAt": "2026-11-30T13:16:50.203Z"
+    },
+    "foaming-slime-glue-sensory-toy": {
+      "id": "11173206556865",
+      "title": "Foaming Slime Glue Sensory Toy",
+      "suffix": "lp-foaming-slime-glue-sensory-toy",
+      "assignedSuffix": "lp-foaming-slime-glue-sensory-toy",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:57 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:57:01.878Z",
+      "publishedAt": "2026-11-30T13:16:50.203Z"
+    },
+    "greedy-chameleon-frog-tongue-mouth-blowing-game-toy-with-mask-interactive-party-board-game-for-kids-adults-wedding-entertainment": {
+      "id": "11173215928513",
+      "title": "Greedy Chameleon Frog Tongue Mouth Blowing Game Toy with Mask Interactive Party Board Game for Kids Adults Wedding Entertainment",
+      "suffix": "lp-greedy-chameleon-frog-tongue-mouth-blowing-game-toy-with",
+      "assignedSuffix": "lp-greedy-chameleon-frog-tongue-mouth-blowing-game-toy-with",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:57 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:57:40.777Z",
+      "publishedAt": "2026-11-30T13:16:50.204Z"
+    },
+    "inflatable-pool-toy-set-with-basketball-hoop-ring-toss-and-cactus-water-games": {
+      "id": "11173180997825",
+      "title": "Inflatable Pool Toy Set with Basketball Hoop Ring Toss and Cactus Water Games",
+      "suffix": "lp-inflatable-pool-toy-set-with-basketball-hoop-ring-toss-an",
+      "assignedSuffix": "lp-inflatable-pool-toy-set-with-basketball-hoop-ring-toss-an",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:58 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:58:13.232Z",
+      "publishedAt": "2026-11-30T13:16:50.206Z"
+    },
+    "kids-firefighter-doctor-police-repairman-and-barber-career-simulation-toys": {
+      "id": "11173101043905",
+      "title": "Kids - Firefighter, Doctor, Police, Repairman, and Barber Career Simulation Toys",
+      "suffix": "lp-kids-firefighter-doctor-police-repairman-and-barber-caree",
+      "assignedSuffix": "lp-kids-firefighter-doctor-police-repairman-and-barber-caree",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:58 desktop+mobile QA pass",
+        "2026-11-30T13:07 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:07:30.101Z",
+      "publishedAt": "2026-11-30T13:16:50.206Z"
+    },
+    "kids-magnetic-flip-art-storage-frame-wall-hanging-picture-display-for-students-drawings": {
+      "id": "11173177819329",
+      "title": "Kids Magnetic Flip Art Storage Frame Wall Hanging Picture Display for Students Drawings",
+      "suffix": "lp-kids-magnetic-flip-art-storage-frame-wall-hanging-picture",
+      "assignedSuffix": "lp-kids-magnetic-flip-art-storage-frame-wall-hanging-picture",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:59 desktop+mobile QA pass",
+        "2026-11-30T13:07 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:07:54.276Z",
+      "publishedAt": "2026-11-30T13:16:50.207Z"
+    },
+    "kids-sand-digging-tools-set-beach-water-play-toy": {
+      "id": "11173098553537",
+      "title": "Kids Sand Digging Tools Set Beach Water Play Toy",
+      "suffix": "lp-kids-sand-digging-tools-set-beach-water-play-toy",
+      "assignedSuffix": "lp-kids-sand-digging-tools-set-beach-water-play-toy",
+      "status": "published",
+      "notes": [
+        "2026-11-30T12:59 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T12:59:47.385Z",
+      "publishedAt": "2026-11-30T13:16:50.207Z"
+    },
+    "kids-uv400-protective-sports-glasses-windproof-cycling-roller-skating-sunglasses-for-boys-girls": {
+      "id": "11173107368129",
+      "title": "Kids UV400 Protective Sports Glasses Windproof Cycling Roller Skating Sunglasses for Boys Girls",
+      "suffix": "lp-kids-uv400-protective-sports-glasses-windproof-cycling-ro",
+      "assignedSuffix": "lp-kids-uv400-protective-sports-glasses-windproof-cycling-ro",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:00 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:00:14.067Z",
+      "publishedAt": "2026-11-30T13:16:50.207Z"
+    },
+    "kids-whack-a-mole-electronic-game-machine": {
+      "id": "11173233066177",
+      "title": "Kids Whack-a-Mole Electronic Game Machine",
+      "suffix": "lp-kids-whack-a-mole-electronic-game-machine",
+      "assignedSuffix": "lp-kids-whack-a-mole-electronic-game-machine",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:00 desktop+mobile QA pass",
+        "2026-11-30T13:14 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:14:00.665Z",
+      "publishedAt": "2026-11-30T13:16:50.208Z"
+    },
+    "liquid-chalk-pen-set-dust-free-erasable-marker-for-blackboard-glass-acrylic-led-light-board-art-drawing-kids": {
+      "id": "11173102026945",
+      "title": "Liquid Chalk Pen Set Dust Free Erasable Marker for Blackboard Glass Acrylic LED Light Board Art Drawing Kids",
+      "suffix": "lp-liquid-chalk-pen-set-dust-free-erasable-marker-for-blackb",
+      "assignedSuffix": "lp-liquid-chalk-pen-set-dust-free-erasable-marker-for-blackb",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:01 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:01:13.709Z",
+      "publishedAt": "2026-11-30T13:16:50.208Z"
+    },
+    "low-boron-crystal-slime-for-kids": {
+      "id": "11173200429249",
+      "title": "Low Boron Crystal Slime for Kids",
+      "suffix": "lp-low-boron-crystal-slime-for-kids",
+      "assignedSuffix": "lp-low-boron-crystal-slime-for-kids",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:01 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:01:40.459Z",
+      "publishedAt": "2026-11-30T13:16:50.209Z"
+    },
+    "magic-water-drawing-mat-for-kids-reusable-colorful-graffiti-floor-play-mat-with-pen-educational-toy": {
+      "id": "11173109989569",
+      "title": "Magic Water Drawing Mat for Kids - Reusable Colorful Graffiti Floor Play Mat with Pen Educational Toy",
+      "suffix": "lp-magic-water-drawing-mat-for-kids-reusable-colorful-graffi",
+      "assignedSuffix": "lp-magic-water-drawing-mat-for-kids-reusable-colorful-graffi",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:02 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:02:04.327Z",
+      "publishedAt": "2026-11-30T13:16:50.209Z"
+    },
+    "mini-color-stack-challenge-portable-educational-travel-board-game-for-kids": {
+      "id": "11173231263937",
+      "title": "Mini Color Stack Challenge Portable Educational Travel Board Game for Kids",
+      "suffix": "lp-mini-color-stack-challenge-portable-educational-travel-bo",
+      "assignedSuffix": "lp-mini-color-stack-challenge-portable-educational-travel-bo",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:02 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:02:24.708Z",
+      "publishedAt": "2026-11-30T13:16:50.209Z"
+    },
+    "plush-toy-with-fluorescent-pen-diy-drawing-kids-gift-box": {
+      "id": "11173104746689",
+      "title": "Plush Toy with Fluorescent Pen DIY Drawing Kids Gift Box",
+      "suffix": "lp-plush-toy-with-fluorescent-pen-diy-drawing-kids-gift-box",
+      "assignedSuffix": "lp-plush-toy-with-fluorescent-pen-diy-drawing-kids-gift-box",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:02 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:02:50.562Z",
+      "publishedAt": "2026-11-30T13:16:50.210Z"
+    },
+    "rainbow-unicorn-color-sand-slime-diy-clay": {
+      "id": "11173209309377",
+      "title": "Rainbow Unicorn Color Sand Slime DIY Clay",
+      "suffix": "lp-rainbow-unicorn-color-sand-slime-diy-clay",
+      "assignedSuffix": "lp-rainbow-unicorn-color-sand-slime-diy-clay",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:03 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:03:13.929Z",
+      "publishedAt": "2026-11-30T13:16:50.210Z"
+    },
+    "silicone-pet-licking-mat-with-suction-cups-slow-feeder-puzzle-bowl-dog-cat-water-drink-station": {
+      "id": "11173185388737",
+      "title": "Silicone Pet Licking Mat with Suction Cups Slow Feeder Puzzle Bowl Dog Cat Water Drink Station",
+      "suffix": "lp-silicone-pet-licking-mat-with-suction-cups-slow-feeder-pu",
+      "assignedSuffix": "lp-silicone-pet-licking-mat-with-suction-cups-slow-feeder-pu",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:03 FAIL silicone-pet-licking-mat-with-suction-cups-slow-feeder-puzzle-bowl-dog-cat-water-drink-station   - desktop: pl-bb text length out of range 43,36,40,17   - mobile: pl-bb text length out of range 4",
+        "2026-11-30T13:13 desktop+mobile QA pass",
+        "2026-11-30T13:15 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:15:46.740Z",
+      "publishedAt": "2026-11-30T13:16:54.853Z"
+    },
+    "stretchable-stress-relief-toy-slime-worm-rainbow-squeeze-toy": {
+      "id": "11173201936577",
+      "title": "Stretchable Stress Relief Toy Slime Worm Rainbow Squeeze Toy",
+      "suffix": "lp-stretchable-stress-relief-toy-slime-worm-rainbow-squeeze",
+      "assignedSuffix": "lp-stretchable-stress-relief-toy-slime-worm-rainbow-squeeze",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:04 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:04:08.056Z",
+      "publishedAt": "2026-11-30T13:16:50.211Z"
+    },
+    "thickened-pvc-inflatable-water-mat-for-infants-toddlers-sensory-play-outdoor": {
+      "id": "11173211832513",
+      "title": "Thickened PVC Inflatable Water Mat for Infants Toddlers Sensory Play Outdoor",
+      "suffix": "lp-thickened-pvc-inflatable-water-mat-for-infants-toddlers-s",
+      "assignedSuffix": "lp-thickened-pvc-inflatable-water-mat-for-infants-toddlers-s",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:04 FAIL thickened-pvc-inflatable-water-mat-for-infants-toddlers-sensory-play-outdoor   - QA script error: Execution context was destroyed, most likely because of a navigation. ",
+        "2026-11-30T13:13 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:13:37.539Z",
+      "publishedAt": "2026-11-30T13:16:50.211Z"
+    },
+    "unzip-the-toy-pinch-and-play": {
+      "id": "11173214191809",
+      "title": "Unzip the toy \"Pinch and Play\"",
+      "suffix": "lp-unzip-the-toy-pinch-and-play",
+      "assignedSuffix": "lp-unzip-the-toy-pinch-and-play",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:05 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:05:30.495Z",
+      "publishedAt": "2026-11-30T13:16:50.212Z"
+    },
+    "wooden-animal-five-note-xylophone-educational-musical-instrument-for-kids": {
+      "id": "11173106352321",
+      "title": "Wooden Animal Five-Note Xylophone Educational Musical Instrument for Kids",
+      "suffix": "lp-wooden-animal-five-note-xylophone-educational-musical-ins",
+      "assignedSuffix": "lp-wooden-animal-five-note-xylophone-educational-musical-ins",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:05 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:05:59.105Z",
+      "publishedAt": "2026-11-30T13:16:50.212Z"
+    },
+    "wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-remote-control-for-kids-and-adults-educational-flying-toy": {
+      "id": "11173103403201",
+      "title": "Wooden DIY Assembly Smart Drone Kit with HD Camera and Remote Control for Kids and Adults Educational Flying Toy",
+      "suffix": "lp-wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-re",
+      "assignedSuffix": "lp-wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-re",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:06 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:06:28.847Z",
+      "publishedAt": "2026-11-30T13:16:50.212Z"
+    },
+    "wooden-parent-child-educational-logic-puzzle-game-for-kids-early-learning-toy": {
+      "id": "11173193875649",
+      "title": "Wooden Parent-Child Educational Logic Puzzle Game for Kids Early Learning Toy",
+      "suffix": "lp-wooden-parent-child-educational-logic-puzzle-game-for-kid",
+      "assignedSuffix": "lp-wooden-parent-child-educational-logic-puzzle-game-for-kid",
+      "status": "published",
+      "notes": [
+        "2026-11-30T13:06 desktop+mobile QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-30T13:06:58.434Z",
+      "publishedAt": "2026-11-30T13:16:50.213Z"
+    }
+  },
+  "store": "kidoora-e0imaaxk.myshopify.com",
+  "shop": "Kidoora",
+  "total": 47,
+  "liveThemeId": "181069840577"
+}

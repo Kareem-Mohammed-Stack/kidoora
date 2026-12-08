@@ -1,0 +1,285 @@
+{
+  "handle": "kids-magnetic-flip-art-storage-frame-wall-hanging-picture-display-for-students-drawings",
+  "suffix": "lp-kids-magnetic-flip-art-storage-frame-wall-hanging-picture",
+  "badge": "5 frame colors · A4, A3 and US Letter",
+  "benefits": [
+    [
+      "pin",
+      "Hang on a wall or stand on a desk"
+    ],
+    [
+      "refresh",
+      "Flip the front open to swap artwork"
+    ],
+    [
+      "layers",
+      "A4, A3, US Letter and more sizes"
+    ],
+    [
+      "shield",
+      "MDF frame with a baked paint finish"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "4",
+        "color_scheme": "background-1",
+        "eyebrow": "Display and store",
+        "heading": "A frame that opens like a cover"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Magnetic flip front",
+            "text": "Open the cover, swap the artwork and close it again, with no tools."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "pin",
+            "title": "Wall or table",
+            "text": "Supports wall hanging and tabletop placement for homes and classrooms."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Several sizes",
+            "text": "Standard sizes including A4, A3 and US Letter fit common paper."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Sturdy build",
+            "text": "MDF board with a baked paint finish for structural stability."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "scheme-64a2b88c-c634-4339-8359-e0e748086a7e",
+        "eyebrow": "Kids art frame",
+        "heading": "Give every drawing a proper place on the wall",
+        "text": "This art frame is made for children and students to display and organize drawings and crafts. Open the front, slide in the newest picture and let the older ones stay stored inside.",
+        "cta_label": "Choose a size and color",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "White hinged art frames open and closed, showing a child drawing of a yellow chick on a sunny meadow"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "5",
+            "label": "frame colors"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3",
+            "label": "outer frame sizes"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Color and size",
+        "heading": "Pick pastel or classic, then match the paper size",
+        "text": "Inner frame colors include black, white, wood color, blue and pink. Outer sizes cover A4, US Letter (8.5 x 11 in) and A3, with smaller and square sizes listed too.",
+        "cta_label": "Choose a size and color",
+        "product_image_index": 2,
+        "image_alt": "Teal and pink open art frames with a hand inserting a cat drawing and a boy portrait displayed"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Inner frame: black, white, wood, blue, pink"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Outer frame: A4, US Letter or A3"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Glass included"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Frame details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Sizes"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "MDF with baked paint finish"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Shape",
+            "value": "Rectangle"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Black, white, wood color, blue, pink"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 460 g to 900 g, depending on size"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "A4 packaging",
+            "value": "36 x 26 x 4 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Glass",
+            "value": "Included"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 kids art frame"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "A4: 21 x 29.7 cm"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "A3: 29.7 x 42 cm"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "US Letter: 8.5 x 11 in"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "10 x 12.5 in (25.4 x 31.8 cm)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "6 x 8 in (15 x 20 cm)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Frame questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Start a gallery of your own",
+        "cta_text": "Choose a frame size and color, then add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose a size and color"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I change the picture?",
+            "answer": "<p>Open the magnetic flip front, swap the artwork and close it.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I hang it on the wall?",
+            "answer": "<p>Yes. It supports both wall hanging and tabletop placement.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What sizes can I choose?",
+            "answer": "<p>A4, A3 and US Letter among others, set in the size option.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>MDF with a baked paint finish.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

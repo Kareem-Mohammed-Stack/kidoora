@@ -1,0 +1,100 @@
+<div class="footer-stage">
+  <div class="footer-stage__stars" aria-hidden="true"></div>
+  <div class="footer-stage__glow" aria-hidden="true"></div>
+
+  <div class="footer-stage__top page-width">
+    <p class="footer-stage__copy">
+      <small>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}</small>
+      {%- if section.settings.copyright != blank -%}
+        <small>
+          {{
+            section.settings.copyright
+            | replace: '[', '<span class="lumin-text__fancy1">'
+            | replace: ']', '</span>'
+            | replace: '((', '<span class="lumin-text__fancy2">'
+            | replace: '))', '</span>'
+          }}
+        </small>
+      {%- endif -%}
+    </p>
+    {%- if section.settings.payment_enable -%}
+      {% render 'payment-icons-footer' %}
+    {%- endif -%}
+  </div>
+
+  <div class="footer-stage__cast" aria-hidden="true">
+    <div class="footer-stage__figure footer-stage__figure--kid">
+      <svg preserveAspectRatio="xMidYMax meet" viewBox="0 0 160 300" fill="none">
+        <ellipse cx="88" cy="292" rx="42" ry="7" fill="rgba(0,0,0,.22)"/>
+        <path d="M78 210v58" stroke="#3d1d72" stroke-width="16" stroke-linecap="round"/>
+        <path d="M108 210v58" stroke="#3d1d72" stroke-width="16" stroke-linecap="round"/>
+        <path d="M64 272h28" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+        <path d="M96 272h28" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+        <path d="M70 148c-22-6-44-12-62-16" stroke="#fdb110" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="8" cy="130" r="8" fill="#ffe7c4"/>
+        <path d="M112 156c16 12 22 30 16 48" stroke="#128f8b" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="126" cy="208" r="8" fill="#ffe7c4"/>
+        <path d="M56 148c2-10 16-22 36-22s34 12 36 26v58c0 18-16 28-36 28s-36-12-36-30z" fill="#16ada8"/>
+        <path d="M74 168h36v22c0 12-8 20-18 20s-18-8-18-20z" fill="#d5f0ef"/>
+        <circle cx="92" cy="86" r="32" fill="#ffe7c4"/>
+        <path d="M64 82c6-30 20-44 32-44 18 0 32 16 34 38-8-14-20-18-34-16-12 2-24 8-32 22z" fill="#5a318f"/>
+        <circle cx="82" cy="90" r="3.2" fill="#2a1458"/>
+        <circle cx="104" cy="90" r="3.2" fill="#2a1458"/>
+        <path d="M86 104c4 5 12 5 16 0" stroke="#2a1458" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="footer-stage__figure footer-stage__figure--mascot">
+      <svg preserveAspectRatio="xMidYMax meet" viewBox="40 0 110 120">
+        <path fill="#5a318f" d="M69.88,65.5l2.74,4.56c2.1,3.5,3.14,7.37,2.43,11.42-.49,2.8-1.49,5.34-3.05,7.71-3.85,5.85-11.21,8.52-17.82,6.24-4.92-1.7-7.79-6.29-7.27-11.42.2-2.02.65-3.86,1.18-5.85,1.26-4.74,2.38-9.36,3.06-14.23.74-5.28.59-10.37-.37-15.61-.82-4.52-1.88-8.8-3.02-13.24-.73-2.84-1.35-5.56-1.74-8.46-.24-1.79-.19-3.58.26-5.31.92-3.5,3.66-6.15,7.27-6.7,2.35-.36,4.6.43,6.43,1.91,5.82,4.69,9.14,13.49,19.7,13.06,1.68-.07,3.47.04,4.12,1.36.3.63.38,1.53.02,2.12l-2.27,3.75-6.52,9.17c-2.95,4.15-5.98,8.92-6.33,14.02-.13,1.88.33,3.75,1.17,5.5ZM59.29,31.93c.27-.11.52-.68.48-1.03-.24-1.95-1.66-3.39-3.49-3.54s-3.56,1.13-3.89,3.02c-.08.44.24,1.03.56,1.08,1.2.18,1.22-1.8,3.32-1.58s1.77,2.56,3.02,2.06ZM73.08,38.12c.25.03.79-.19.9-.41.57-1.09.42-2.29-.12-3.31-.62-1.19-1.7-1.95-2.93-1.98s-2.46.44-3.13,1.6c-.15.25-.07.91.14,1.06.68.49,2.04-1.05,3.52,0,1.62,1.16.58,2.9,1.62,3.03ZM61.83,39.56c-3.82-1.61-3.92-4.64-5.27-4.06-1.54.67.52,6.96,5.83,7.66,3.91.52,7.08-2.21,6.46-3.48s-2.9,1.61-7.02-.13Z"/>
+        <path fill="#16ada8" d="M111.9,97.62c-4.29-.27-7.94-2.25-11.03-4.97-2.23-1.96-4.01-4.14-5.96-6.41l-12.2-14.24c-2.13-2.49-4.53-4.54-7.22-6.38-.44-.3-.81-.69-.88-1.16s.22-1.12.68-1.46c3.96-2.94,8.36-5.19,13.16-6.39,3.43-.86,6.83-.61,9.99.88,7.9,3.74,17.54,11.14,23.95,17.14,4.61,4.32,6.12,10.55,2.83,16.1-2.73,4.61-7.8,7.25-13.33,6.9Z"/>
+        <path fill="#fdb110" d="M72.78,61.79c-.47.31-1.1.3-1.45.13-1.51-.75,0-5.03,1.23-7.3,1.47-2.71,3.14-5.19,5.13-7.6l15.98-19.45c2.21-2.69,4.54-5.06,7.1-7.38,3.89-3.52,9.07-6.47,14.34-6.18,4.09.22,7.47,2.64,8.95,6.41,3.26,8.3-5.23,17.4-11.68,22.34-5.13,3.93-10.67,7.12-16.61,9.65-2.58,1.1-5.05,1.82-7.76,2.5-5.47,1.38-10.45,3.8-15.23,6.89Z"/>
+        <circle fill="#fdb110" cx="79.96" cy="13.05" r="13.05"/>
+      </svg>
+    </div>
+
+    <div class="footer-stage__figure footer-stage__figure--bear">
+      <svg preserveAspectRatio="xMidYMax meet" viewBox="0 0 180 320" fill="none">
+        <ellipse cx="90" cy="308" rx="46" ry="8" fill="rgba(0,0,0,.18)"/>
+        <circle cx="48" cy="78" r="22" fill="#5a318f"/>
+        <circle cx="132" cy="78" r="22" fill="#5a318f"/>
+        <circle cx="48" cy="78" r="11" fill="#16ada8"/>
+        <circle cx="132" cy="78" r="11" fill="#16ada8"/>
+        <ellipse cx="90" cy="168" rx="62" ry="70" fill="#6b3eaa"/>
+        <ellipse cx="90" cy="184" rx="36" ry="40" fill="#fdb110"/>
+        <circle cx="90" cy="92" r="48" fill="#6b3eaa"/>
+        <ellipse cx="90" cy="108" rx="22" ry="16" fill="#ffe7c4"/>
+        <circle cx="74" cy="88" r="5" fill="#2a1458"/>
+        <circle cx="106" cy="88" r="5" fill="#2a1458"/>
+        <ellipse cx="90" cy="104" rx="5" ry="3.5" fill="#2a1458"/>
+        <path d="M80 112c6 6 14 6 20 0" stroke="#2a1458" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M36 176c-16 8-22 28-14 40" stroke="#6b3eaa" stroke-width="16" stroke-linecap="round"/>
+        <path d="M144 176c16 8 22 28 14 40" stroke="#6b3eaa" stroke-width="16" stroke-linecap="round"/>
+        <circle cx="20" cy="214" r="8" fill="#fdb110"/>
+        <path d="M58 230c4 28 8 52 6 66" stroke="#5a318f" stroke-width="18" stroke-linecap="round"/>
+        <path d="M122 230c-4 28-8 52-6 66" stroke="#5a318f" stroke-width="18" stroke-linecap="round"/>
+        <path d="M48 300h24" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+        <path d="M108 300h24" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="footer-stage__figure footer-stage__figure--dino">
+      <svg preserveAspectRatio="xMidYMax meet" viewBox="0 0 180 300" fill="none">
+        <ellipse cx="86" cy="292" rx="44" ry="7" fill="rgba(0,0,0,.22)"/>
+        <path d="M118 186c28 4 42 22 40 40-8 6-22 2-32-8" fill="#128f8b"/>
+        <path d="M68 210v68" stroke="#0e7e7a" stroke-width="16" stroke-linecap="round"/>
+        <path d="M104 214v64" stroke="#0e7e7a" stroke-width="16" stroke-linecap="round"/>
+        <path d="M54 280h30" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+        <path d="M92 280h30" stroke="#fdb110" stroke-width="10" stroke-linecap="round"/>
+        <ellipse cx="90" cy="168" rx="54" ry="64" fill="#16ada8"/>
+        <ellipse cx="84" cy="184" rx="26" ry="32" fill="#d5f0ef"/>
+        <path d="M68 112l6-16 8 12 8-14 8 14 8-12 6 16z" fill="#fdb110"/>
+        <circle cx="110" cy="150" r="6" fill="#2a1458"/>
+        <circle cx="112" cy="148" r="2" fill="#fff"/>
+        <path d="M98 168c6 6 16 6 22-1" stroke="#2a1458" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M46 180c-10 8-8 22 2 28" stroke="#16ada8" stroke-width="12" stroke-linecap="round"/>
+        <rect x="18" y="198" width="18" height="14" rx="3" fill="#5a318f"/>
+      </svg>
+    </div>
+  </div>
+</div>

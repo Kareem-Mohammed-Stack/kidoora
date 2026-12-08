@@ -1,0 +1,252 @@
+{
+  "handle": "diy-slow-rising-squishy-stress-ball-kit-tpe-sensory-fidget-toy-for-adults-kids",
+  "suffix": "lp-diy-slow-rising-squishy-stress-ball-kit-tpe-sensory-fidge",
+  "badge": "DIY kit · TPE · ages 14+",
+  "benefits": [
+    [
+      "sparkles",
+      "Make your own stress balls"
+    ],
+    [
+      "hand",
+      "Slow-rebound squishy texture"
+    ],
+    [
+      "shield",
+      "Non-toxic TPE, for ages 14+"
+    ],
+    [
+      "box",
+      "Color box kit, 24 x 18.2 x 5.5 cm"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "eyebrow": "DIY squishy kit",
+        "heading": "Make squeezable stress balls in your own colors",
+        "text": "Everything for crafting your own slow-rising squishies is in the box. Mix, shape and fill your own designs, then squeeze them for a satisfying slow rebound.",
+        "cta_label": "Get the kit",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 1,
+        "image_alt": "Open DIY squishy kit box with colorful materials and a hand squeezing a pink glitter ball beside finished stress balls"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "344 g",
+            "label": "round ball kit"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Fun squeezing",
+        "heading": "Your own designs, ready to squeeze",
+        "text": "The kit is built for creativity and personal expression. The product photo shows finished balls in swirls, glitter and candy-bead styles beside a child holding a bright pink ball.",
+        "cta_label": "Get the kit",
+        "product_image_index": 0,
+        "image_alt": "Smiling girl holding a glittery pink ball next to several colorful swirl, glitter and bead stress balls and the kit box"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "DIY materials included"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Slow-rebound texture"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Color box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "inverse",
+        "eyebrow": "What it offers",
+        "heading": "Craft first, then squeeze"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Create your own",
+            "text": "Use the included materials to make unique stress balls and express your style."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Slow rising fun",
+            "text": "The soft, slow-rebound texture rewards repeated squeezing."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Skill building",
+            "text": "Crafting supports hand-eye coordination, sensory perception and fine motor skills."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "TPE material",
+            "text": "Made from non-toxic TPE, listed for users aged 14 and above."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Kit details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "TPE (thermoplastic elastomer)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14 years and above"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Box size (round ball kit)",
+            "value": "24 x 18.2 x 5.5 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight (round ball kit)",
+            "value": "344 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 DIY material kit, 1 color box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This page lists the Round DIY Kit."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The kit is a craft project, so allow time to make the balls before playing."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Kit questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Start making your squishies",
+        "cta_text": "Add the DIY kit to your cart.",
+        "show_price": true,
+        "cta_label": "Get the kit"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists ages 14 and above.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>TPE (thermoplastic elastomer), described as non-toxic.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which kit is this?",
+            "answer": "<p>The Round DIY Kit, in a color box measuring 24 x 18.2 x 5.5 cm.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

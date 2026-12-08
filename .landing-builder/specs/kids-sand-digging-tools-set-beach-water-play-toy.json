@@ -1,0 +1,269 @@
+{
+  "handle": "kids-sand-digging-tools-set-beach-water-play-toy",
+  "suffix": "lp-kids-sand-digging-tools-set-beach-water-play-toy",
+  "badge": "3 to 9-piece sets · green, yellow or pink",
+  "benefits": [
+    [
+      "bowl",
+      "Bucket sets from 3 to 9 pieces"
+    ],
+    [
+      "umbrella",
+      "For sandpits, beaches and water play"
+    ],
+    [
+      "shield",
+      "Non-toxic plastic and soft rubber"
+    ],
+    [
+      "hand",
+      "Shovels, rakes and sand molds"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Sand and water play",
+        "heading": "Dig, build and pour wherever the sand is"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "umbrella",
+            "title": "Indoors or out",
+            "text": "Suitable for indoor sand pits as well as outdoor beach or water play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Skill building",
+            "text": "Digging and building help develop hand-eye coordination, creativity and social skills."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Sturdy and safe",
+            "text": "Non-toxic plastic and soft rubber made to withstand frequent use in sand and water."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Macaron colors",
+        "heading": "A bright yellow bucket, an orange trowel and a blue rake",
+        "text": "The sets come in green, yellow and pink, with matching buckets and shovels in cheerful pastel colors. The 5- and 9-piece sets also add a kettle for watering the sand.",
+        "cta_label": "Choose your set",
+        "product_image_index": 3,
+        "image_alt": "Yellow sand bucket, orange trowel, green rake and blue scoop on a beach with dune grass behind"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "4-piece and 8-piece bucket sets"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "5-piece and 9-piece sets with a kettle"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Dump truck sets with 4, 8 or 9 pieces"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "eyebrow": "Beach toy sets",
+        "heading": "A bucket, shovel and molds for every sandcastle",
+        "text": "Pick the set size that suits your sandbox, from a 3-piece shovel set up to 9-piece bucket sets. Every set is made for digging, building and splashing.",
+        "cta_label": "Choose your set",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Green, yellow and pink beach buckets with blue shovels, rakes and sand molds on a sunny sand surface"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3-9",
+            "label": "pieces per set"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3",
+            "label": "bucket colors"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "inverse",
+        "specs_heading": "Set details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Set options"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic and soft rubber"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Function",
+            "value": "Sand digging and water play"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4-6 years and 7-14 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Green, yellow, pink"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 sand toy set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "3-piece beach shovel set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "4-piece bucket set (green, yellow, pink)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "5-piece bucket and kettle set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "8-piece bucket set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "9-piece bucket and kettle set"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Dump truck plus a 4, 8 or 9-piece set"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Sand toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Head for the sandbox",
+        "cta_text": "Pick a set size and color, then add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your set"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Plastic and soft rubber, which the manufacturer describes as non-toxic.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Where can it be used?",
+            "answer": "<p>In indoor sand pits and outdoors at the beach or for water play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What set sizes are there?",
+            "answer": "<p>3, 4, 5, 8 and 9 pieces, plus dump truck sets.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The listing mentions children aged 4 to 6 and 7 to 14.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

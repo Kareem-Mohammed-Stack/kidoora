@@ -1,0 +1,98 @@
+{
+  "handle": "wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-remote-control-for-kids-and-adults-educational-flying-toy",
+  "suffix": "lp-wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-re",
+  "url": "http://127.0.0.1:9292/products/wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-remote-control-for-kids-and-adults-educational-flying-toy?view=lp-wooden-diy-assembly-smart-drone-kit-with-hd-camera-and-re",
+  "at": "2026-11-30T13:06:02.417Z",
+  "pass": true,
+  "issues": [
+    "note: variant id unchanged after clicking options (may be same variant or unavailable combo)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Wooden DIY Assembly Smart Drone Kit with HD Camera and Remote Control for Kids and Adults Educational Flying Toy",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          29,
+          30,
+          23,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 1,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Wooden DIY Assembly Smart Drone Kit with HD Camera and Remote Control for Kids and Adults Educational Flying Toy",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          29,
+          30,
+          23,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 1,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010635137217",
+    "after": "51010635137217",
+    "changed": false
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010635137217",
+    "submitted": "51010635137217",
+    "requests": 1
+  }
+}

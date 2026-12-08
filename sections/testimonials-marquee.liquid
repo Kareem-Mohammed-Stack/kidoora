@@ -1,0 +1,444 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .testimonials-section-{{ section.id }} {
+    background-color: #020614;
+    background-image: 
+      radial-gradient(ellipse 80% 50% at 50% -12%, rgba(90, 49, 143, 0.45) 0%, rgba(90, 49, 143, 0.12) 50%, transparent 80%),
+      radial-gradient(circle 450px at 8% 80%, rgba(90, 49, 143, 0.22) 0%, transparent 70%),
+      radial-gradient(circle 420px at 92% 25%, rgba(100, 61, 150, 0.18) 0%, transparent 70%),
+      linear-gradient(180deg, #020614 0%, #050c26 40%, #071235 70%, #020614 100%);
+    color: #ffffff;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .testimonials-ambient-light {
+    position: absolute;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(800px, 92vw);
+    height: 260px;
+    background: radial-gradient(ellipse at center, rgba(90, 49, 143, 0.42) 0%, rgba(90, 49, 143, 0.1) 50%, transparent 75%);
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .testimonials-header-{{ section.id }} {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 48px auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .testimonials-badge-{{ section.id }} {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(90, 49, 143, 0.18);
+    border: 1px solid rgba(90, 49, 143, 0.5);
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #b5a2cd;
+    margin-bottom: 20px;
+    box-shadow: 0 0 24px rgba(90, 49, 143, 0.25);
+  }
+
+  .testimonials-badge__dot {
+    width: 6px;
+    height: 6px;
+    background: #5a318f;
+    box-shadow: 0 0 8px rgba(90, 49, 143, 0.9);
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .testimonials-title-{{ section.id }} {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 24px rgba(90, 49, 143, 0.35);
+  }
+
+  @media screen and (max-width: 749px) {
+    .testimonials-title-{{ section.id }} {
+      font-size: 28px;
+    }
+  }
+
+  .testimonials-subtitle-{{ section.id }} {
+    font-size: 15px;
+    color: #94a3b8;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* Marquee Track Container */
+  .testimonials-marquee-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 10px 0;
+    z-index: 2;
+  }
+
+  .testimonials-marquee-wrapper:hover .testimonials-marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* Left & Right gradient fade overlay */
+  .testimonials-marquee-wrapper::before,
+  .testimonials-marquee-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 120px;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .testimonials-marquee-wrapper::before {
+    left: 0;
+    background: linear-gradient(to right, #020614 0%, rgba(2, 6, 20, 0.85) 45%, transparent 100%);
+  }
+
+  .testimonials-marquee-wrapper::after {
+    right: 0;
+    background: linear-gradient(to left, #020614 0%, rgba(2, 6, 20, 0.85) 45%, transparent 100%);
+  }
+
+  .testimonials-marquee-row {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .testimonials-marquee-track {
+    display: flex;
+    gap: 20px;
+    flex-shrink: 0;
+    animation: marquee-scroll 45s linear infinite;
+  }
+
+  .testimonials-marquee-track--reverse {
+    animation: marquee-scroll-reverse 45s linear infinite;
+  }
+
+  @keyframes marquee-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes marquee-scroll-reverse {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  /* Testimonial Card */
+  .testimonial-card {
+    width: 360px;
+    flex-shrink: 0;
+    background: rgba(8, 16, 38, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(90, 49, 143, 0.22);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-5px);
+    background: rgba(13, 25, 58, 0.9);
+    border-color: rgba(90, 49, 143, 0.75);
+    box-shadow: 0 16px 40px rgba(90, 49, 143, 0.28), 0 0 24px rgba(90, 49, 143, 0.2);
+  }
+
+  .testimonial-card__stars {
+    color: #f59e0b;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: -4px;
+  }
+
+  .testimonial-card__text {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #cbd5e1;
+    margin: 0;
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .testimonial-card__author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
+  }
+
+  .testimonial-card__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    color: #ffffff;
+    flex-shrink: 0;
+    text-transform: uppercase;
+  }
+
+  .testimonial-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .testimonial-card__name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+  }
+
+  .testimonial-card__badge {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+  }
+{%- endstyle -%}
+
+{%- assign is_product_page = false -%}
+{%- if template.name == 'product' and product != blank -%}
+  {%- assign is_product_page = true -%}
+{%- endif -%}
+
+{%- assign product_reviews = blank -%}
+{%- comment -%} general-store: homepage/fallback cards render ONLY genuine reviews from shop.metafields.custom.store_testimonials {%- endcomment -%}
+{%- assign store_reviews = shop.metafields.custom.store_testimonials.value -%}
+{%- if is_product_page -%}
+  {%- comment -%} Only genuine reviews from product.metafields.custom.product_testimonials; no generated fallback. {%- endcomment -%}
+  {%- assign product_reviews = product.metafields.custom.product_testimonials.value -%}
+{%- endif -%}
+
+{%- if product_reviews == blank and store_reviews == blank -%}{%- assign gs_hide_testimonials = true -%}{%- endif -%}
+{%- unless gs_hide_testimonials -%}
+<div id="testimonials-section" class="testimonials-section-{{ section.id }} section-{{ section.id }}-padding">
+  <div class="testimonials-ambient-light"></div>
+  <div class="testimonials-header-{{ section.id }}">
+    {%- if is_product_page and product_reviews != blank -%}
+      <div class="testimonials-badge-{{ section.id }}">
+        <span class="testimonials-badge__dot"></span>
+        <span>✦ PRODUCT OVERVIEW & REVIEWS</span>
+      </div>
+      <h2 class="testimonials-title-{{ section.id }}">
+        Editorial Evaluation & Insights
+      </h2>
+      <p class="testimonials-subtitle-{{ section.id }}">
+        AI-generated editorial overview and feature evaluations based strictly on product specifications. Not a customer review.
+      </p>
+    {%- else -%}
+      {%- if section.settings.badge_text != blank -%}
+        <div class="testimonials-badge-{{ section.id }}">
+          <span class="testimonials-badge__dot"></span>
+          <span>✦ {{ section.settings.badge_text }}</span>
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.title != blank -%}
+        <h2 class="testimonials-title-{{ section.id }}">
+          {{ section.settings.title }}
+        </h2>
+      {%- endif -%}
+
+      {%- if section.settings.subtitle != blank -%}
+        <p class="testimonials-subtitle-{{ section.id }}">
+          {{ section.settings.subtitle }}
+        </p>
+      {%- endif -%}
+    {%- endif -%}
+  </div>
+
+  <div class="testimonials-marquee-wrapper">
+    <!-- Row 1: Left to Right -->
+    <div class="testimonials-marquee-row">
+      <div class="testimonials-marquee-track">
+        {%- if is_product_page and product_reviews != blank -%}
+          {%- for i in (1..2) -%}
+            {%- for card in product_reviews limit: 4 -%}
+              <div class="testimonial-card">
+                <div class="testimonial-card__stars">★★★★★</div>
+                <p class="testimonial-card__text">{{ card.quote }}</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__avatar" style="background-color: {{ card.color | default: '#0284c7' }};">{{ card.initials | default: 'ED' }}</div>
+                  <div class="testimonial-card__info">
+                    <p class="testimonial-card__name">{{ card.author }}</p>
+                    <p class="testimonial-card__badge">{{ card.badge | default: 'Editorial Review' }}</p>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          {%- endfor -%}
+        {%- else -%}{%- for i in (1..2) -%}
+            {%- for card in store_reviews offset: 0 limit: 4 -%}
+              <div class="testimonial-card">
+                <div class="testimonial-card__stars">{%- assign stars = card.rating | default: 5 -%}{%- for s in (1..stars) -%}★{%- endfor -%}</div>
+                <p class="testimonial-card__text">{{ card.quote | escape }}</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__avatar" style="background-color: {{ card.color | default: '#5a318f' }};">{{ card.initials | escape }}</div>
+                  <div class="testimonial-card__info">
+                    <p class="testimonial-card__name">{{ card.author | escape }}</p>
+                    <p class="testimonial-card__badge">{{ card.badge | escape }}</p>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+
+    <!-- Row 2: Right to Left (Reverse) -->
+    <div class="testimonials-marquee-row">
+      <div class="testimonials-marquee-track testimonials-marquee-track--reverse">
+        {%- if is_product_page and product_reviews != blank -%}
+          {%- for i in (1..2) -%}
+            {%- for card in product_reviews offset: 4 limit: 4 -%}
+              <div class="testimonial-card">
+                <div class="testimonial-card__stars">★★★★★</div>
+                <p class="testimonial-card__text">{{ card.quote }}</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__avatar" style="background-color: {{ card.color | default: '#5a318f' }};">{{ card.initials | default: 'ED' }}</div>
+                  <div class="testimonial-card__info">
+                    <p class="testimonial-card__name">{{ card.author }}</p>
+                    <p class="testimonial-card__badge">{{ card.badge | default: 'Editorial Review' }}</p>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          {%- endfor -%}
+        {%- else -%}{%- for i in (1..2) -%}
+            {%- for card in store_reviews offset: 4 limit: 4 -%}
+              <div class="testimonial-card">
+                <div class="testimonial-card__stars">{%- assign stars = card.rating | default: 5 -%}{%- for s in (1..stars) -%}★{%- endfor -%}</div>
+                <p class="testimonial-card__text">{{ card.quote | escape }}</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__avatar" style="background-color: {{ card.color | default: '#5a318f' }};">{{ card.initials | escape }}</div>
+                  <div class="testimonial-card__info">
+                    <p class="testimonial-card__name">{{ card.author | escape }}</p>
+                    <p class="testimonial-card__badge">{{ card.badge | escape }}</p>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+{%- endunless -%}
+
+{% schema %}
+{
+  "name": "Testimonials Marquee",
+  "tag": "section",
+  "class": "section section-testimonials-marquee",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "default": "VERIFIED REVIEWS",
+      "label": "Badge Text"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "default": "Loved by shoppers worldwide",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "default": "Real orders. Real results. The reason people come back.",
+      "label": "Subtitle"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#090f1f"
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 64
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials Marquee"
+    }
+  ]
+}
+{% endschema %}

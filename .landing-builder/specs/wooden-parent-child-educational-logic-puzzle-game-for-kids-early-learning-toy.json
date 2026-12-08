@@ -1,0 +1,252 @@
+{
+  "handle": "wooden-parent-child-educational-logic-puzzle-game-for-kids-early-learning-toy",
+  "suffix": "lp-wooden-parent-child-educational-logic-puzzle-game-for-kid",
+  "badge": "2 wooden puzzle games · parent-child play",
+  "benefits": [
+    [
+      "puzzle",
+      "2 wooden puzzle games to choose from"
+    ],
+    [
+      "heart",
+      "Parent-child Quick Battle play"
+    ],
+    [
+      "leaf",
+      "Natural wood with smooth edges"
+    ],
+    [
+      "smile",
+      "Listed for ages 4 to 6"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Block puzzle",
+        "heading": "Fit the colorful blocks to the picture card",
+        "text": "Hundreds of small wooden pieces in bright colors have to be arranged to match the pattern on each card. The product photos show the pieces spread out beside cards that give the target shape.",
+        "cta_label": "Choose your game",
+        "product_image_index": 1,
+        "image_alt": "Colorful wooden block pieces arranged around pattern cards on a white background"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Wooden pieces and pattern cards"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Instruction manual included"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Color box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Think and play",
+        "heading": "A puzzle for two"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Logic and focus",
+            "text": "Builds logical thinking, concentration and problem-solving skills."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Play together",
+            "text": "Encourages cooperative play between parents and children."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "target",
+            "title": "Quick Battle modes",
+            "text": "Competitive rounds make learning fun and keep children engaged."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "inverse",
+        "eyebrow": "Two styles",
+        "heading": "Choose the square puzzle or the quick-solve battle",
+        "text": "The CS block puzzle focuses on fitting shapes, while the GB quick-fight game turns the same idea into a head-to-head race. Both are made of natural wood.",
+        "cta_label": "Choose your game",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Boxed wooden block puzzle game with colorful pieces and pattern cards laid out on a wooden table"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "2",
+            "label": "game styles"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4-6",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Game details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Wood"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "0.25 to 0.3 kg, depending on the model"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package size",
+            "value": "15 x 17 x 3.5 cm or 17 x 15 x 3.5 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4-6 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 wooden puzzle set, 1 instruction manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose CS Block Puzzle or GB Quick Fight in the Color option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Wood is described as natural, with smooth edges and a non-toxic finish."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Puzzle questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Make family time a puzzle",
+        "cta_text": "Pick a game and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your game"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which games can I choose?",
+            "answer": "<p>The CS block puzzle and the GB quick-fight puzzle.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists children aged 4 to 6.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Natural wood with smooth edges.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>A wooden puzzle set and an instruction manual.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

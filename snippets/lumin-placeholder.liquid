@@ -1,0 +1,5 @@
+{% if settings.use_placeholder_color %}
+  <img width="1200" height="1200" data-kid-dim style="background: {{ settings.placeholder_color }};display: block;width: 100%;height: auto;" alt="">
+{% else %}
+  {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+{% endif %}

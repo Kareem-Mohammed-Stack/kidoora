@@ -1,0 +1,324 @@
+{
+  "handle": "kids-uv400-protective-sports-glasses-windproof-cycling-roller-skating-sunglasses-for-boys-girls",
+  "suffix": "lp-kids-uv400-protective-sports-glasses-windproof-cycling-ro",
+  "badge": "8 frame and lens styles · ages 3 to 10",
+  "benefits": [
+    [
+      "sun",
+      "UV400 lens protection rating"
+    ],
+    [
+      "wind",
+      "Windproof and dustproof design"
+    ],
+    [
+      "feather",
+      "Lightweight polycarbonate frame and lens"
+    ],
+    [
+      "smile",
+      "Half-frame fit for ages 3 to 10"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-2",
+        "eyebrow": "Kids sports sunglasses",
+        "heading": "Wraparound shades for bikes, skates and scooters",
+        "text": "These sporty half-frame glasses have a one-piece lens with a mirrored finish and a frame designed for children aged 3 to 10. Choose from eight color combinations.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 1,
+        "image_alt": "Pink sports sunglasses with a mirrored rainbow lens resting on a white block against a pink background"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "UV400",
+            "label": "lens rating"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3-10",
+            "label": "recommended age"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "8",
+            "label": "color styles"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Built for active kids",
+        "heading": "Light, sporty and made to stay on"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sun",
+            "title": "UV400 rating",
+            "text": "The listing gives UV400 protection and a Category 3 sunshade transmittance."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Polycarbonate parts",
+            "text": "PC lenses and frames described as durable, lightweight and shatter-resistant."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "wind",
+            "title": "Windproof and dustproof",
+            "text": "Designed to shield eyes from wind and debris while cycling or skating."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Secure half-frame fit",
+            "text": "An ergonomic half-frame structure aims to prevent slipping during movement."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Glasses details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Frame and lens options"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "3-10 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Lens material",
+            "value": "Polycarbonate (PC)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Frame material",
+            "value": "PC"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "UV protection",
+            "value": "UV400"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Polarized",
+            "value": "No"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Structure",
+            "value": "Half frame"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Style",
+            "value": "Polygon / sporty"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Transmittance",
+            "value": "Category 3 (sunshade)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 pair of sunglasses"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Black frame, gray lens"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Green frame, color film"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Blue frame, color film"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Black frame, color film"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Red frame, color film"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pink frame, color film"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Black frame, silver lens"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "White frame, color film"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Red and orange",
+        "heading": "Speckled frames and mirrored lenses",
+        "text": "The frames carry a speckled pattern with cut-out arms, and the mirrored lenses reflect a spread of warm colors. The red frame with its orange mirror is one of the eight options.",
+        "cta_label": "Choose your style",
+        "product_image_index": 9,
+        "image_alt": "Sports sunglasses with a red speckled frame and orange to green mirrored lens on a white background"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Eight frame and lens combinations"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Polarization is not included"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Windproof design"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Sunglasses questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Pick a pair for the next ride",
+        "cta_text": "Choose a frame and lens combination and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your style"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age are they for?",
+            "answer": "<p>The manufacturer lists children aged 3 to 10.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Are they polarized?",
+            "answer": "<p>No. The lenses are not polarized.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What are they made of?",
+            "answer": "<p>Polycarbonate (PC) lenses and frames.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What UV rating do they have?",
+            "answer": "<p>UV400, with a Category 3 sunshade transmittance.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

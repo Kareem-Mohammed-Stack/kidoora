@@ -1,0 +1,96 @@
+{
+  "handle": "cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll-with-movable-tail-for-kids-girls-boys",
+  "suffix": "lp-cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll",
+  "url": "http://127.0.0.1:9393/products/cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll-with-movable-tail-for-kids-girls-boys?view=lp-cute-capybara-plush-toy-bracelet-soft-stuffed-animal-doll",
+  "at": "2026-11-30T13:59:39.155Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cute Capybara Plush Toy Bracelet Soft Stuffed Animal Doll with Movable Tail for Kids Girls Boys",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          33,
+          23,
+          38,
+          16
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 13,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cute Capybara Plush Toy Bracelet Soft Stuffed Animal Doll with Movable Tail for Kids Girls Boys",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          33,
+          23,
+          38,
+          16
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 13,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010816671937",
+    "after": "51010817032385",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010817032385",
+    "submitted": "51010817032385",
+    "requests": 1
+  }
+}

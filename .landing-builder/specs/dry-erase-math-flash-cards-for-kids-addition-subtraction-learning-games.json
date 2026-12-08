@@ -1,0 +1,244 @@
+{
+  "handle": "dry-erase-math-flash-cards-for-kids-addition-subtraction-learning-games",
+  "suffix": "lp-dry-erase-math-flash-cards-for-kids-addition-subtraction",
+  "badge": "Reusable sheet · 2 pens included",
+  "benefits": [
+    [
+      "refresh",
+      "Dry-erase surface, use again and again"
+    ],
+    [
+      "brush",
+      "2 pens included with each sheet"
+    ],
+    [
+      "ruler",
+      "30.5 x 23 cm writing space"
+    ],
+    [
+      "puzzle",
+      "Addition and subtraction practice"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Math practice",
+        "heading": "Write it, wipe it, work it out again",
+        "text": "This dry-erase sheet is built for children learning addition and subtraction. The product photos show place value and regrouping layouts with colored blocks to match each number.",
+        "cta_label": "Get the flash card",
+        "product_image_index": 2,
+        "image_alt": "Woman and two children at a table using green dry-erase place-value cards with colored blocks"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Reusable dry-erase surface"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Place value and regrouping layouts shown"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Two pens included"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-1",
+        "eyebrow": "Reusable flash card",
+        "heading": "One sheet for endless addition and subtraction practice",
+        "text": "The dry-erase surface can be written on and wiped clean for repeated practice, with no wasted paper. Each sheet comes with 2 pens, so it is ready to use out of the box.",
+        "cta_label": "Get the flash card",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Stack of green place-value dry-erase cards with a hand writing on one using a marker"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "2",
+            "label": "pens included"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "30.5 x 23 cm",
+            "label": "sheet size"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "What you get",
+        "heading": "Built for repeat practice"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Reusable",
+            "text": "Write and wipe repeatedly, so you do not waste paper."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Addition and subtraction",
+            "text": "Designed to build foundational math skills in a fun, interactive way."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "ruler",
+            "title": "Easy to carry",
+            "text": "A 30.5 x 23 cm size gives writing room without being bulky for small hands."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Flash card details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Size",
+            "value": "30.5 x 23 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Craft",
+            "value": "UV printing"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Included",
+            "value": "2 pens"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 dry-erase flash card, 2 pens"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This is a single sheet that includes 2 pens."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The photos show place-value and regrouping layouts."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Flash card questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Add a sheet to your math routine",
+        "cta_text": "Add the dry-erase flash card to your cart.",
+        "show_price": true,
+        "cta_label": "Get the flash card"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Are pens included?",
+            "answer": "<p>Yes. Each sheet includes 2 pens.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can it be reused?",
+            "answer": "<p>Yes. The dry-erase surface can be wiped clean and used again.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What does it teach?",
+            "answer": "<p>Addition and subtraction.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How big is it?",
+            "answer": "<p>30.5 x 23 cm.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

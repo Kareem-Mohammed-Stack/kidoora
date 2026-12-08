@@ -1,0 +1,308 @@
+{
+  "handle": "diy-magic-wave-ball-kit-with-electric-inflator-educational-plastic-toy-for-kids-parent-child-interaction-game",
+  "suffix": "lp-diy-magic-wave-ball-kit-with-electric-inflator-educationa",
+  "badge": "8 set options · electric inflator",
+  "benefits": [
+    [
+      "layers",
+      "78 to 497 pieces, 8 set options"
+    ],
+    [
+      "zap",
+      "Electric inflator fills balloons"
+    ],
+    [
+      "smile",
+      "Parent-child DIY play"
+    ],
+    [
+      "puzzle",
+      "Jungle, monster or standard theme"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-1",
+        "eyebrow": "DIY magic ball kit",
+        "heading": "Build your own colorful ball creatures",
+        "text": "Fill balloons with the electric inflator, then add eyes, stickers and decorative pieces to make your own magic wave balls. Choose from compact 78-piece kits to a 497-piece set.",
+        "cta_label": "Choose a set",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Hands holding a blue winged ball creature with big eyes, with other colorful ball creatures and an inflator behind"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "78-497",
+            "label": "pieces by set"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3-6",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "layout": "columns",
+        "color_scheme": "background-1",
+        "eyebrow": "How a kit comes together",
+        "heading": "Pick a set, inflate, assemble"
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Choose a set",
+            "text": "Sets run from 78 to 497 pieces, with monster, jungle and standard themes."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Fill the balloons",
+            "text": "Use the electric inflator that comes with the set to fill the balloons."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Assemble your balls",
+            "text": "Add eyes, stickers and accessories to make each magic ball your own."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Why kids like it",
+        "heading": "Creative, hands-on and made to share"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Hands-on assembly",
+            "text": "DIY play fosters creativity and interest in making their own magic balls."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Visual and sensory skills",
+            "text": "Supports visual perception, hand-eye coordination and sensory skills."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Parent-child time",
+            "text": "Designed to encourage communication and shared fun."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "The inflator",
+        "heading": "An electric inflator takes care of the balloons",
+        "text": "Sets with an inflator are built so that balloon filling is easy. Refill options for balloons, a separate inflator and a storage box are listed in the option selector too.",
+        "cta_label": "Choose a set",
+        "product_image_index": 1,
+        "image_alt": "White and purple electric balloon inflator with a pink tray"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Balloon refills in 30, 60, 120 and 240 piece packs"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Inflator-only and storage-box-only options"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Paper box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Kit details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Set options"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "DIY magic wave ball toy set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "3-6 years, under 14"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Paper box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Themes",
+            "value": "Jungle, monster, standard"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 magic ball kit, balloons, 1 inflator, 1 manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "78-piece set plus inflator"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "182-piece set plus inflator (48-balloon option)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "236-piece monster or jungle set plus inflator (102-balloon option)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "302-piece set plus inflator (168-balloon option)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "497-piece set plus inflator (210-balloon option)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Gift box editions of 278, 332, 406 and 500 pieces"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Kit questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Choose the size of your magic ball party",
+        "cta_text": "Pick a set and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose a set"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists children aged 3 to 6 and under 14.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is an inflator included?",
+            "answer": "<p>Most sets include an electric inflator. Check the selector for accessories-only options.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many pieces are in a set?",
+            "answer": "<p>From 78 pieces up to about 500, depending on the set you choose.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which themes are there?",
+            "answer": "<p>Jungle, monster and standard themes.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

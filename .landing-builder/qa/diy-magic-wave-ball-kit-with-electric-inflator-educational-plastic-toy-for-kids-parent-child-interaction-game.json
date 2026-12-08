@@ -1,0 +1,96 @@
+{
+  "handle": "diy-magic-wave-ball-kit-with-electric-inflator-educational-plastic-toy-for-kids-parent-child-interaction-game",
+  "suffix": "lp-diy-magic-wave-ball-kit-with-electric-inflator-educationa",
+  "url": "http://127.0.0.1:9393/products/diy-magic-wave-ball-kit-with-electric-inflator-educational-plastic-toy-for-kids-parent-child-interaction-game?view=lp-diy-magic-wave-ball-kit-with-electric-inflator-educationa",
+  "at": "2026-11-30T14:00:56.590Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "DIY Magic Wave Ball Kit with Electric Inflator Educational Plastic Toy for Kids Parent Child Interaction Game",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          31,
+          32,
+          21,
+          33
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "DIY Magic Wave Ball Kit with Electric Inflator Educational Plastic Toy for Kids Parent Child Interaction Game",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          31,
+          32,
+          21,
+          33
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "51010632483009",
+    "after": "51010632712385",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "51010632712385",
+    "submitted": "51010632712385",
+    "requests": 1
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "handle": "unzip-the-toy-pinch-and-play",
+  "suffix": "lp-unzip-the-toy-pinch-and-play",
+  "badge": "4 cm or 6 cm squeeze toy · 10 color options",
+  "benefits": [
+    [
+      "hand",
+      "Soft TPR you can squeeze and mold"
+    ],
+    [
+      "volume",
+      "Makes amusing noises when squeezed"
+    ],
+    [
+      "move",
+      "4 cm or 6 cm, pocket-size"
+    ],
+    [
+      "sparkles",
+      "10 options, incl. two-tone and ice blue"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "eyebrow": "Pinch and play",
+        "heading": "A squishy crystal-textured ball to pinch, squeeze and mold",
+        "text": "The grainy, translucent surface and soft TPR body make this a satisfying fidget toy. Squeeze it and it makes an amusing noise, then reshape it and start again.",
+        "cta_label": "Choose your color",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Hand holding a translucent blue sugar-crystal textured squeeze ball against a white background"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4-6 cm",
+            "label": "sizes"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "TPR",
+            "label": "soft material"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "tall",
+        "color_scheme": "background-1",
+        "eyebrow": "Amber",
+        "heading": "Bright translucent colors with a frosted finish",
+        "text": "The product photos show orange, amber, green, blue and purple balls with a frosted, sugar-like surface. Two-tone, ice blue and transparent white options are available too.",
+        "cta_label": "Choose your color",
+        "product_image_index": 7,
+        "image_alt": "Amber orange translucent squeeze ball with a frosted crystal surface on a white plate"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "6 cm in red, pink, dark green, orange, blue, green or purple"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Two-color, ice blue and transparent white"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "4 cm size in a random color"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Pocket fidget",
+        "heading": "Small, soft and ready to squeeze"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Moldable and squeezable",
+            "text": "TPR material gives a soft, kneadable texture that can be shaped over and over."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "volume",
+            "title": "Sound-activated fun",
+            "text": "It makes amusing noises when you squeeze it."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Easy to carry",
+            "text": "The small size slips into a pocket or bag for on-the-go play."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Toy details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "TPR"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Sizes",
+            "value": "4 cm (random color) or 6 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "6 cm colors",
+            "value": "Red, pink, dark green, orange, blue, green, purple"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Special colors",
+            "value": "Two-color, ice blue, transparent white"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power",
+            "value": "Non-electric"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14 years and up"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 TPR squeeze toy"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The 4 cm size ships in a random color."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose size and color in the Color option."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Squeeze toy questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Find your favorite squish",
+        "cta_text": "Choose a size and color and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your color"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>TPR, a soft and elastic material.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does it need batteries?",
+            "answer": "<p>No. It is non-electric.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists 14 years and up.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I choose the color on the 4 cm size?",
+            "answer": "<p>No. The 4 cm size is sold in a random color.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}
